@@ -58,5 +58,3 @@ AddModCharacter("mukuro", "FEMALE")                        --注册添加角色�
 
 
 
-
-modimport("scripts/util/mukuro_skins.lua")                 --导入皮肤调用器
