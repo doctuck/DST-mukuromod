@@ -1,21 +1,21 @@
 
 -- 人物皮肤
-local function MakeYOSHINOSkin(name, data, notemp, free)
+local function MakeMUKUROSkin(name, data, notemp, free)
 	local d = {}
 	d.rarity = "典藏"
 	d.rarityorder = 2
 	d.raritycorlor = { 0 / 255, 255 / 255, 249 / 255, 1 }
 	d.release_group = -1001
-	d.skin_tags = { "BASE", "yoshino", "CHARACTER" }
+	d.skin_tags = { "BASE", "mukuro", "CHARACTER" }
 	d.skins = {
 		normal_skin = name,
-		ghost_skin = "ghost_yoshino_build"
+		ghost_skin = "ghost_mukuro_build"
 	}
 	--if not free then
-	--	d.checkfn = YOSHINO_API.YOSHINOSkinCheckFn
-	--	d.checkclientfn = YOSHINO_API.YOSHINOSkinCheckFn
+	--	d.checkfn = MUKURO_API.MUKUROSkinCheckFn
+	--	d.checkclientfn = MUKURO_API.MUKUROSkinCheckFn
 	--end
-	d.share_bigportrait_name = "yoshino"
+	d.share_bigportrait_name = "mokuro"
 	d.FrameSymbol = "Reward"    --想用的背景板样式（这个只能用官方的）
     --如果传入数据缺失，默认使用上面的
     --否则遍历传进来的数据进行覆盖
@@ -23,16 +23,16 @@ local function MakeYOSHINOSkin(name, data, notemp, free)
 		d[k] = v
 	end
     --创建皮肤
-	YOSHINO_API.MakeCharacterSkin("yoshino", name, d)
-	--if not notemp then
-	--	local d2 = shallowcopy(d)
-	--	d2.rarity = "限时体验"
-	--	d2.rarityorder = 80
-	--	d2.raritycorlor = { 0.957, 0.769, 0.188, 1 }
-	--	d2.FrameSymbol = "heirloom"
-	--	d2.name = data.name .. "(限时)"
-	--	YOSHINO_API.MakeCharacterSkin("yoshino", name .. "_tmp", d2)
-	--end
+	MUKURO_API.MakeCharacterSkin("mukuro", name, d)
+	--[[if not notemp then
+		local d2 = shallowcopy(d)
+		d2.rarity = "限时体验"
+		d2.rarityorder = 80
+		d2.raritycorlor = { 0.957, 0.769, 0.188, 1 }
+		d2.FrameSymbol = "heirloom"
+		d2.name = data.name .. "(限时)"
+		MUKURO_API.MakeCharacterSkin("MUKURO", name .. "_tmp", d2)
+	end--]]
 end
 
 -- 官方稀有度排序表(自定义的必定在官方的前面)
@@ -59,7 +59,7 @@ end
 	Complimentary = 16		--免费
 }--]]
 
-MakeYOSHINOSkin("mukuro_none", {
+MakeMUKUROSkin("mukuro_none", {
 	name = "星宫六喰", -- 皮肤的名称
 	des = "六喰的休闲衣装", -- 皮肤界面的描述
 	quotes = "六儿想回太空...", -- 选人界面的描述

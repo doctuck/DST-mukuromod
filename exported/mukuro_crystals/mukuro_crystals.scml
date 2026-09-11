@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
+    <folder id="0">
+        <file id="0" name="mukuro_crystal.png" width="400" height="400" pivot_x="0.5" pivot_y="0.159692"/>
+        <file id="1" name="mukuro_anticrystal.png" width="400" height="400" pivot_x="0.5" pivot_y="0.149716"/>
+    </folder>
+    <entity id="0" name="mukuro_crystals">
+        <animation id="0" name="tiphereth_idle" length="2000">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="mukuro_crystal" folder="0" file="0" abs_x="0" abs_y="10" abs_pivot_x="0.5" abs_pivot_y="0.159692" abs_angle="360" abs_scale_x="0.4" abs_scale_y="0.4" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="1000">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                </key>
+                <key id="2" time="2000">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="mukuro_crystal">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" y="10" scale_x="0.4" scale_y="0.4"/>
+                </key>
+                <key id="1" time="1000" spin="0">
+                    <object folder="0" file="0" y="30" scale_x="0.4" scale_y="0.4"/>
+                </key>
+                <key id="2" time="2000" spin="0">
+                    <object folder="0" file="0" y="10" scale_x="0.4" scale_y="0.4"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="kaitul_idle" length="2000">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="mukuro_anticrystal" folder="0" file="1" abs_x="0" abs_y="10" abs_pivot_x="0.5" abs_pivot_y="0.149716" abs_angle="360" abs_scale_x="0.4" abs_scale_y="0.4" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="1000">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="mukuro_anticrystal">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" y="10" scale_x="0.4" scale_y="0.4"/>
+                </key>
+                <key id="1" time="1000" spin="0">
+                    <object folder="0" file="1" y="30" scale_x="0.4" scale_y="0.4"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

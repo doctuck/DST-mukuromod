@@ -1,19 +1,20 @@
 --人物英文名字生成网站：https://gg.dstealth.com/Dont-Starve-Together
 local language = locale == "zh" or locale == "zhr" or false
 name = language and "星宫·六喰" or "Hoshimiya_Mukuro" --mod名字
-description = [[
+description = language and [[
 ver 1.0
 《约会大作战》中的星宫六喰
 模组仅上传steam
 
-1.关于模组的设置，其中灵力最大值的设定需要进入游戏后等待5~10秒左右才会更改显示的值
-（不过不用担心，只是显示bug(懒得改了)，数值显示正常就行，最大值在服务器那边也是正常的只是同步会延迟一点）
-2.空间震用了蚁狮地震的特效模拟，但星宫六喰从太空到地面不属于邻界现世，所以不会触发空间震，默认是关闭此项。
-
 反馈可加Q群
+]] or [[
+ver 1.0
+Hoshimiya_Mukuro from the anime 《Date A Live》
+The mod is only available on Steam
+
 ]]
 author = "doctuckos"
-version = "1.0"
+version = "0.6"
 version_compatible = version
 forumthread = "" --不在单机版使用所以不管
 server_filter_tags = { "mukuro", "zodiac", "星宫六喰", "约会大作战", "doctuckos" }
@@ -23,7 +24,7 @@ icon = "modicon.tex"
 
 api_version = 6                    --单机版本号
 api_version = 10                   --联机版本号
-priority = -12                       --加载时的优先度，数字越大优先级越高，最多100
+priority = 0                       --加载时的优先度，数字越大优先级越高，最多100
 
 dst_compatible = true              --兼容联机
 dont_starve_compatible = false     --不兼容单机原版
@@ -96,22 +97,33 @@ end
 
 --mod配置
 configuration_options = {
-	AddTitle("人物特性设置"),
+	AddTitle("语言(language)"),
+	{
+		name = "modlanguage", --主键
+		label = language and "语言" or "language",
+		hover = language and "只有简中和机翻英语两种" or "Only Chinese or machine-translated English is available.",
+		options = {
+			{description = "中文", data = true},
+			{description = "English", data = false}
+		},
+		default = language,
+	},
+	AddTitle("人物特性设置(Set the character's traits)"),
 	{
 		name = "max_spiritual_energy", --主键
 		label = language and "灵力最大值设定" or "Set Max spiritual_energy",
-		hover = "设置六喰的灵力最大值\n选择人物后再更改不会生效, 此时需要重选人物",
+		hover = language and "设置六喰的灵力最大值\n选择人物后再更改不会生效, 此时需要重选人物" or "Set Mukuro's maximum spiritual_energy.\nChanges won't take effect after selecting a character, so you'll need to pick the character again.",
 		options = max_energy,
-		default = 100
+		default = 100,
 	},
 	{
 		name = "space_shake", --主键
-		label = language and "空间震" or "need the earthquake",
-		hover = "人物首次生成时是否产生空间震(地裂效果)",
+		label = language and "空间震" or "open the space quake?",
+		hover = language and "人物首次生成时是否产生空间震(地裂效果)" or "Does a space quake (crack effect) happen when the character spawns for the first time",
 		options = {
 			{description = "Yes", data = 1},
 			{description = "No", data = 0}
 		},
-		default = 0
+		default = 0,
 	},
 }

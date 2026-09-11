@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
+    <folder id="0" name="swap_michael">
+        <file id="0" name="swap_michael/swap_michael-0.png" width="300" height="300" pivot_x="0.480132" pivot_y="0.47351"/>
+    </folder>
+    <folder id="1" name="swap_michael_spear">
+        <file id="0" name="swap_michael_spear/swap_michael_spear-0.png" width="300" height="300" pivot_x="0.453642" pivot_y="0.403974"/>
+    </folder>
+    <entity id="0" name="swap_mukuro_michael">
+        <animation id="0" name="BUILD" length="400">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="swap_michael-0" folder="0" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.480132" abs_pivot_y="0.47351" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="swap_michael-0">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+    <entity id="1" name="swap_mukuro_michael_spear">
+        <animation id="0" name="BUILD" length="400">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="swap_michael_spear-0" folder="1" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.453642" abs_pivot_y="0.403974" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="swap_michael_spear-0">
+                <key id="0" spin="0">
+                    <object folder="1" file="0"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>
