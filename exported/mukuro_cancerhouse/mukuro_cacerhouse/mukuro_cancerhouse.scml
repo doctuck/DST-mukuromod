@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+	<folder id="0" name="shop">
+		<file id="0" name="shop/shop-0.png" width="1152" height="864" pivot_x="0.494801" pivot_y="0.14317876" />
+	</folder>
+	<folder id="1" name="shopbase">
+		<file id="0" name="shopbase/shopbase-0.png" width="1152" height="864" pivot_x="0.5" pivot_y="0.5" />
+	</folder>
+	<entity id="0" name="mukuro_cancerhouse">
+		<animation id="0" name="idle" length="132" interval="33">
+			<mainline>
+				<key id="0" time="0">
+					<object_ref id="0" timeline="0" key="0" z_index="0" name="shop" />
+				</key>
+				<key id="1" time="33">
+					<object_ref id="0" timeline="0" key="1" z_index="0" name="shop" />
+				</key>
+				<key id="2" time="66">
+					<object_ref id="0" timeline="0" key="2" z_index="0" name="shop" />
+				</key>
+				<key id="3" time="99">
+					<object_ref id="0" timeline="0" key="3" z_index="0" name="shop" />
+				</key>
+				<key id="4" time="132">
+					<object_ref id="0" timeline="1" key="0" z_index="0" name="mukuro_house" />
+				</key>
+			</mainline>
+			<timeline id="0" name="shop">
+				<key id="0" time="0" spin="0">
+					<object folder="0" file="0" x="0" y="-0.000015258789" scale_x="1" scale_y="1" angle="0" />
+				</key>
+				<key id="1" time="33" spin="0">
+					<object folder="0" file="0" x="0" y="-0.000015258789" scale_x="1" scale_y="1" angle="0" />
+				</key>
+				<key id="2" time="66" spin="0">
+					<object folder="0" file="0" x="0" y="-0.000015258789" scale_x="1" scale_y="1" angle="0" />
+				</key>
+				<key id="3" time="99" spin="0">
+					<object folder="0" file="0" x="0" y="-0.000015258789" scale_x="1" scale_y="1" angle="0" />
+				</key>
+			</timeline>
+			<timeline id="1" name="mukuro_house">
+				<key id="0" time="132" spin="0">
+					<object folder="0" file="0" x="0" y="-0.000015258789" scale_x="1" scale_y="1" angle="0" />
+				</key>
+			</timeline>
+		</animation>
+	</entity>
+	<entity id="1" name="mukuro_cancerhousebase">
+		<animation id="0" name="idle" length="33" interval="33">
+			<mainline>
+				<key id="0" time="0">
+					<object_ref id="0" timeline="0" key="0" z_index="0" name="shopbase" />
+				</key>
+			</mainline>
+			<timeline id="0" name="shopbase">
+				<key id="0" time="0" spin="0">
+					<object folder="1" file="0" x="10" y="98" scale_x="1" scale_y="1" angle="0" />
+				</key>
+			</timeline>
+		</animation>
+	</entity>
+</spriter_data>

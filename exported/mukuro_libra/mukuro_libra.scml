@@ -1,0 +1,859 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
+    <folder id="0" name="libra_plate">
+        <file id="0" name="libra_plate/libra_plate-0.png" width="800" height="320" pivot_x="0.5" pivot_y="0.25"/>
+        <file id="1" name="libra_plate/libra_plate-1.png" width="320" height="120" pivot_x="0.5" pivot_y="0.0833333"/>
+        <file id="2" name="libra_plate/libra_plate-2.png" width="320" height="120" pivot_x="0.5" pivot_y="0.0833333"/>
+    </folder>
+    <folder id="1" name="machine_shadow">
+        <file id="0" name="machine_shadow/machine_shadow-0.png" width="212" height="55" pivot_x="0.500007" pivot_y="0.500427"/>
+    </folder>
+    <folder id="2" name="libra_base">
+        <file id="0" name="libra_base/libra_base-0.png" width="800" height="600" pivot_x="0.5" pivot_y="0.141667"/>
+    </folder>
+    <folder id="3" name="item_left">
+        <file id="0" name="item_left/item_left-0.png" width="100" height="100" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="4" name="item_right">
+        <file id="0" name="item_right/item_right-0.png" width="100" height="100" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <entity id="0" name="mukuro_libra">
+        <animation id="0" name="getitem" length="693">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="machine_shadow" folder="1" file="0" abs_x="-3.257343" abs_y="13.615931" abs_pivot_x="0.500007" abs_pivot_y="0.500427" abs_angle="0" abs_scale_x="2.94" abs_scale_y="1.526" abs_a="1" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" name="libra_plate" folder="0" file="0" abs_x="-1.739189" abs_y="374.67578" abs_pivot_x="0.5" abs_pivot_y="0.25" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="4" key="0" z_index="1"/>
+                    <object_ref id="2" name="libra_plate_1" folder="0" file="2" abs_x="240" abs_y="421.4" abs_pivot_x="0.5" abs_pivot_y="0.083333" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="5" key="0" z_index="2"/>
+                    <object_ref id="3" name="libra_plate_2" folder="0" file="1" abs_x="-240" abs_y="421.4" abs_pivot_x="0.5" abs_pivot_y="0.083333" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="6" key="0" z_index="3"/>
+                    <object_ref id="4" name="libra_base" folder="2" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.141667" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="3" key="0" z_index="4"/>
+                    <object_ref id="5" name="libra_item" folder="4" file="0" abs_x="241.62473" abs_y="515.5168" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="1" key="0" z_index="5"/>
+                    <object_ref id="6" name="libra_item_1" folder="3" file="0" abs_x="-245.10318" abs_y="513.9957" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="2" key="0" z_index="6"/>
+                </key>
+                <key id="1" time="33">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="1" z_index="6"/>
+                </key>
+                <key id="2" time="66">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="2" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="2" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="2" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="2" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="2" z_index="6"/>
+                </key>
+                <key id="3" time="99">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="3" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="3" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="3" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="3" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="3" z_index="6"/>
+                </key>
+                <key id="4" time="132">
+                    <object_ref id="0" timeline="0" key="4" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="4" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="4" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="4" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="4" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="4" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="4" z_index="6"/>
+                </key>
+                <key id="5" time="165">
+                    <object_ref id="0" timeline="0" key="5" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="5" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="5" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="5" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="5" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="5" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="5" z_index="6"/>
+                </key>
+                <key id="6" time="198">
+                    <object_ref id="0" timeline="0" key="6" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="6" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="6" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="6" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="6" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="6" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="6" z_index="6"/>
+                </key>
+                <key id="7" time="231">
+                    <object_ref id="0" timeline="0" key="7" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="7" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="7" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="7" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="7" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="7" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="7" z_index="6"/>
+                </key>
+                <key id="8" time="264">
+                    <object_ref id="0" timeline="0" key="8" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="8" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="8" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="8" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="8" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="8" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="8" z_index="6"/>
+                </key>
+                <key id="9" time="297">
+                    <object_ref id="0" timeline="0" key="9" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="9" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="9" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="9" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="9" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="9" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="9" z_index="6"/>
+                </key>
+                <key id="10" time="330">
+                    <object_ref id="0" timeline="0" key="10" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="10" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="10" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="10" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="10" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="10" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="10" z_index="6"/>
+                </key>
+                <key id="11" time="363">
+                    <object_ref id="0" timeline="0" key="11" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="11" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="11" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="11" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="11" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="11" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="11" z_index="6"/>
+                </key>
+                <key id="12" time="396">
+                    <object_ref id="0" timeline="0" key="12" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="12" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="12" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="12" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="12" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="12" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="12" z_index="6"/>
+                </key>
+                <key id="13" time="429">
+                    <object_ref id="0" timeline="0" key="13" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="13" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="13" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="13" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="13" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="13" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="13" z_index="6"/>
+                </key>
+                <key id="14" time="462">
+                    <object_ref id="0" timeline="0" key="14" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="14" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="14" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="14" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="14" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="14" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="14" z_index="6"/>
+                </key>
+                <key id="15" time="495">
+                    <object_ref id="0" timeline="0" key="15" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="15" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="15" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="15" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="15" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="15" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="15" z_index="6"/>
+                </key>
+                <key id="16" time="528">
+                    <object_ref id="0" timeline="0" key="16" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="16" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="16" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="16" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="16" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="16" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="16" z_index="6"/>
+                </key>
+                <key id="17" time="561">
+                    <object_ref id="0" timeline="0" key="17" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="17" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="17" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="17" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="17" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="17" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="17" z_index="6"/>
+                </key>
+                <key id="18" time="594">
+                    <object_ref id="0" timeline="0" key="18" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="18" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="18" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="18" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="18" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="18" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="18" z_index="6"/>
+                </key>
+                <key id="19" time="627">
+                    <object_ref id="0" timeline="0" key="19" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="19" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="19" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="19" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="19" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="19" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="19" z_index="6"/>
+                </key>
+                <key id="20" time="660">
+                    <object_ref id="0" timeline="0" key="20" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="20" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="20" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="20" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="20" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="20" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="20" z_index="6"/>
+                </key>
+                <key id="21" time="693">
+                    <object_ref id="0" timeline="0" key="21" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="21" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="21" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="21" z_index="3"/>
+                    <object_ref id="4" timeline="3" key="21" z_index="4"/>
+                    <object_ref id="5" timeline="1" key="21" z_index="5"/>
+                    <object_ref id="6" timeline="2" key="21" z_index="6"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="machine_shadow">
+                <key id="0" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="1" time="33" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="2" time="66" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="3" time="99" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="4" time="132" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="5" time="165" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="6" time="198" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="7" time="231" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="8" time="264" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="9" time="297" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="10" time="330" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="11" time="363" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="12" time="396" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="13" time="429" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="14" time="462" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="15" time="495" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="16" time="528" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="17" time="561" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="18" time="594" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="19" time="627" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="20" time="660" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="21" time="693" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="libra_item">
+                <key id="0" curve_type="instant">
+                    <object folder="4" file="0" x="241.62473" y="515.5168" angle="0"/>
+                </key>
+                <key id="1" time="33" curve_type="instant">
+                    <object folder="4" file="0" x="241.43372" y="517.6433" angle="0" scale_x="0.999962" scale_y="0.999962"/>
+                </key>
+                <key id="2" time="66" curve_type="instant">
+                    <object folder="4" file="0" x="241.15982" y="520.3846" angle="0" scale_x="0.9998" scale_y="0.9998"/>
+                </key>
+                <key id="3" time="99" curve_type="instant">
+                    <object folder="4" file="0" x="240.88043" y="522.90454" angle="0" scale_x="0.999538" scale_y="0.999538"/>
+                </key>
+                <key id="4" time="132" curve_type="instant">
+                    <object folder="4" file="0" x="240.63792" y="524.9197" angle="0"/>
+                </key>
+                <key id="5" time="165" curve_type="instant">
+                    <object folder="4" file="0" x="240.2836" y="527.63965" angle="0"/>
+                </key>
+                <key id="6" time="198" curve_type="instant">
+                    <object folder="4" file="0" x="239.92877" y="530.1513" angle="0"/>
+                </key>
+                <key id="7" time="231" curve_type="instant">
+                    <object folder="4" file="0" x="239.67506" y="531.841" angle="0"/>
+                </key>
+                <key id="8" time="264" curve_type="instant">
+                    <object folder="4" file="0" x="239.36923" y="533.77856" angle="0"/>
+                </key>
+                <key id="9" time="297" curve_type="instant">
+                    <object folder="4" file="0" x="239.12766" y="535.24207" angle="0"/>
+                </key>
+                <key id="10" time="330" curve_type="instant">
+                    <object folder="4" file="0" x="238.93538" y="536.36914" angle="0"/>
+                </key>
+                <key id="11" time="363" curve_type="instant">
+                    <object folder="4" file="0" x="238.47107" y="538.96906" angle="0"/>
+                </key>
+                <key id="12" time="396" curve_type="instant">
+                    <object folder="4" file="0" x="237.98029" y="541.5556" angle="0"/>
+                </key>
+                <key id="13" time="429" curve_type="instant">
+                    <object folder="4" file="0" x="237.69942" y="542.9712" angle="0"/>
+                </key>
+                <key id="14" time="462" curve_type="instant">
+                    <object folder="4" file="0" x="237.4626" y="544.1321" angle="0"/>
+                </key>
+                <key id="15" time="495" curve_type="instant">
+                    <object folder="4" file="0" x="237.28996" y="544.9607" angle="0"/>
+                </key>
+                <key id="16" time="528" curve_type="instant">
+                    <object folder="4" file="0" x="236.79247" y="547.27234" angle="0"/>
+                </key>
+                <key id="17" time="561" curve_type="instant">
+                    <object folder="4" file="0" x="236.42813" y="548.8998" angle="0"/>
+                </key>
+                <key id="18" time="594" curve_type="instant">
+                    <object folder="4" file="0" x="235.88387" y="551.23956" angle="0"/>
+                </key>
+                <key id="19" time="627" curve_type="instant">
+                    <object folder="4" file="0" x="234.49988" y="556.7715" angle="0"/>
+                </key>
+                <key id="20" time="660" curve_type="instant">
+                    <object folder="4" file="0" x="235.17355" y="554.1471" angle="0"/>
+                </key>
+                <key id="21" time="693" curve_type="instant">
+                    <object folder="4" file="0" x="235.17355" y="554.1471" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="libra_item_1">
+                <key id="0" curve_type="instant">
+                    <object folder="3" file="0" x="-245.10318" y="513.9957" angle="0"/>
+                </key>
+                <key id="1" time="33" curve_type="instant">
+                    <object folder="3" file="0" x="-245.2623" y="511.86765" angle="0" scale_x="0.999962" scale_y="0.999962"/>
+                </key>
+                <key id="2" time="66" curve_type="instant">
+                    <object folder="3" file="0" x="-245.44011" y="509.1199" angle="0" scale_x="0.9998" scale_y="0.9998"/>
+                </key>
+                <key id="3" time="99" curve_type="instant">
+                    <object folder="3" file="0" x="-245.57634" y="506.58954" angle="0" scale_x="0.999538" scale_y="0.999538"/>
+                </key>
+                <key id="4" time="132" curve_type="instant">
+                    <object folder="3" file="0" x="-245.66649" y="504.56284" angle="0"/>
+                </key>
+                <key id="5" time="165" curve_type="instant">
+                    <object folder="3" file="0" x="-245.76155" y="501.82294" angle="0"/>
+                </key>
+                <key id="6" time="198" curve_type="instant">
+                    <object folder="3" file="0" x="-245.82205" y="499.28833" angle="0"/>
+                </key>
+                <key id="7" time="231" curve_type="instant">
+                    <object folder="3" file="0" x="-245.84796" y="497.58078" angle="0"/>
+                </key>
+                <key id="8" time="264" curve_type="instant">
+                    <object folder="3" file="0" x="-245.86298" y="495.62027" angle="0"/>
+                </key>
+                <key id="9" time="297" curve_type="instant">
+                    <object folder="3" file="0" x="-245.86389" y="494.13776" angle="0"/>
+                </key>
+                <key id="10" time="330" curve_type="instant">
+                    <object folder="3" file="0" x="-245.85844" y="492.99503" angle="0"/>
+                </key>
+                <key id="11" time="363" curve_type="instant">
+                    <object folder="3" file="0" x="-245.82542" y="490.35553" angle="0"/>
+                </key>
+                <key id="12" time="396" curve_type="instant">
+                    <object folder="3" file="0" x="-245.7641" y="487.72488" angle="0"/>
+                </key>
+                <key id="13" time="429" curve_type="instant">
+                    <object folder="3" file="0" x="-245.71844" y="486.2831" angle="0"/>
+                </key>
+                <key id="14" time="462" curve_type="instant">
+                    <object folder="3" file="0" x="-245.6746" y="485.09973" angle="0"/>
+                </key>
+                <key id="15" time="495" curve_type="instant">
+                    <object folder="3" file="0" x="-245.63977" y="484.25446" angle="0"/>
+                </key>
+                <key id="16" time="528" curve_type="instant">
+                    <object folder="3" file="0" x="-245.52695" y="481.8938" angle="0"/>
+                </key>
+                <key id="17" time="561" curve_type="instant">
+                    <object folder="3" file="0" x="-245.43362" y="480.2295" angle="0"/>
+                </key>
+                <key id="18" time="594" curve_type="instant">
+                    <object folder="3" file="0" x="-245.27922" y="477.83347" angle="0"/>
+                </key>
+                <key id="19" time="627" curve_type="instant">
+                    <object folder="3" file="0" x="-244.81842" y="472.15265" angle="0"/>
+                </key>
+                <key id="20" time="660" curve_type="instant">
+                    <object folder="3" file="0" x="-245.0539" y="474.85043" angle="0"/>
+                </key>
+                <key id="21" time="693" curve_type="instant">
+                    <object folder="3" file="0" x="-245.0539" y="474.85043" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="libra_base">
+                <key id="0" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="1" time="33" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="2" time="66" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="3" time="99" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="4" time="132" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="5" time="165" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="6" time="198" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="7" time="231" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="8" time="264" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="9" time="297" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="10" time="330" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="11" time="363" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="12" time="396" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="13" time="429" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="14" time="462" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="15" time="495" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="16" time="528" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="17" time="561" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="18" time="594" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="19" time="627" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="20" time="660" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+                <key id="21" time="693" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="libra_plate">
+                <key id="0" curve_type="instant">
+                    <object folder="0" file="0" x="-1.739189" y="374.67578" angle="0"/>
+                </key>
+                <key id="1" time="33" curve_type="instant">
+                    <object folder="0" file="0" x="-0.689772" y="374.68036" angle="0.500843"/>
+                </key>
+                <key id="2" time="66" curve_type="instant">
+                    <object folder="0" file="0" x="0.664172" y="374.69983" angle="1.147084"/>
+                </key>
+                <key id="3" time="99" curve_type="instant">
+                    <object folder="0" file="0" x="1.909943" y="374.73126" angle="1.741822"/>
+                </key>
+                <key id="4" time="132" curve_type="instant">
+                    <object folder="0" file="0" x="2.907006" y="374.76572" angle="2.217957"/>
+                </key>
+                <key id="5" time="165" curve_type="instant">
+                    <object folder="0" file="0" x="4.253886" y="374.82547" angle="2.861394"/>
+                </key>
+                <key id="6" time="198" curve_type="instant">
+                    <object folder="0" file="0" x="5.498785" y="374.89417" angle="3.45643"/>
+                </key>
+                <key id="7" time="231" curve_type="instant">
+                    <object folder="0" file="0" x="6.336899" y="374.94772" angle="3.857238"/>
+                </key>
+                <key id="8" time="264" curve_type="instant">
+                    <object folder="0" file="0" x="7.298599" y="375.01648" angle="4.317384"/>
+                </key>
+                <key id="9" time="297" curve_type="instant">
+                    <object folder="0" file="0" x="8.025423" y="375.07358" angle="4.66533"/>
+                </key>
+                <key id="10" time="330" curve_type="instant">
+                    <object folder="0" file="0" x="8.585425" y="375.1206" angle="4.933533"/>
+                </key>
+                <key id="11" time="363" curve_type="instant">
+                    <object folder="0" file="0" x="9.878113" y="375.23923" angle="5.553065"/>
+                </key>
+                <key id="12" time="396" curve_type="instant">
+                    <object folder="0" file="0" x="11.165358" y="375.37137" angle="6.170637"/>
+                </key>
+                <key id="13" time="429" curve_type="instant">
+                    <object folder="0" file="0" x="11.870386" y="375.4497" angle="6.509184"/>
+                </key>
+                <key id="14" time="462" curve_type="instant">
+                    <object folder="0" file="0" x="12.448805" y="375.51712" angle="6.787105"/>
+                </key>
+                <key id="15" time="495" curve_type="instant">
+                    <object folder="0" file="0" x="12.861835" y="375.56702" angle="6.985657"/>
+                </key>
+                <key id="16" time="528" curve_type="instant">
+                    <object folder="0" file="0" x="14.014738" y="375.71393" angle="7.540335"/>
+                </key>
+                <key id="17" time="561" curve_type="instant">
+                    <object folder="0" file="0" x="14.827015" y="375.82428" angle="7.931556"/>
+                </key>
+                <key id="18" time="594" curve_type="instant">
+                    <object folder="0" file="0" x="15.995651" y="375.99295" angle="8.495072"/>
+                </key>
+                <key id="19" time="627" curve_type="instant">
+                    <object folder="0" file="0" x="18.762703" y="376.43933" angle="9.832757"/>
+                </key>
+                <key id="20" time="660" curve_type="instant">
+                    <object folder="0" file="0" x="17.44929" y="376.21918" angle="9.19718"/>
+                </key>
+                <key id="21" time="693" curve_type="instant">
+                    <object folder="0" file="0" x="17.44929" y="376.21918" angle="9.19718"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="libra_plate_1">
+                <key id="0" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="421.4" angle="0"/>
+                </key>
+                <key id="1" time="33" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="423.526" angle="0"/>
+                </key>
+                <key id="2" time="66" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="426.268" angle="0"/>
+                </key>
+                <key id="3" time="99" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="428.788" angle="0"/>
+                </key>
+                <key id="4" time="132" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="430.803" angle="0"/>
+                </key>
+                <key id="5" time="165" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="433.523" angle="0"/>
+                </key>
+                <key id="6" time="198" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="436.034" angle="0"/>
+                </key>
+                <key id="7" time="231" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="437.724" angle="0"/>
+                </key>
+                <key id="8" time="264" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="439.662" angle="0"/>
+                </key>
+                <key id="9" time="297" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="441.125" angle="0"/>
+                </key>
+                <key id="10" time="330" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="442.252" angle="0"/>
+                </key>
+                <key id="11" time="363" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="444.852" angle="0"/>
+                </key>
+                <key id="12" time="396" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="447.439" angle="0"/>
+                </key>
+                <key id="13" time="429" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="448.854" angle="0"/>
+                </key>
+                <key id="14" time="462" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="450.015" angle="0"/>
+                </key>
+                <key id="15" time="495" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="450.844" angle="0"/>
+                </key>
+                <key id="16" time="528" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="453.155" angle="0"/>
+                </key>
+                <key id="17" time="561" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="454.783" angle="0"/>
+                </key>
+                <key id="18" time="594" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="457.123" angle="0"/>
+                </key>
+                <key id="19" time="627" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="462.654" angle="0"/>
+                </key>
+                <key id="20" time="660" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="460.03" angle="0"/>
+                </key>
+                <key id="21" time="693" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="460.03" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="libra_plate_2">
+                <key id="0" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="421.4" angle="0"/>
+                </key>
+                <key id="1" time="33" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="419.272" angle="0"/>
+                </key>
+                <key id="2" time="66" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="416.524" angle="0"/>
+                </key>
+                <key id="3" time="99" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="413.994" angle="0"/>
+                </key>
+                <key id="4" time="132" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="411.967" angle="0"/>
+                </key>
+                <key id="5" time="165" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="409.227" angle="0"/>
+                </key>
+                <key id="6" time="198" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="406.692" angle="0"/>
+                </key>
+                <key id="7" time="231" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="404.985" angle="0"/>
+                </key>
+                <key id="8" time="264" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="403.024" angle="0"/>
+                </key>
+                <key id="9" time="297" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="401.542" angle="0"/>
+                </key>
+                <key id="10" time="330" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="400.399" angle="0"/>
+                </key>
+                <key id="11" time="363" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="397.76" angle="0"/>
+                </key>
+                <key id="12" time="396" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="395.129" angle="0"/>
+                </key>
+                <key id="13" time="429" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="393.687" angle="0"/>
+                </key>
+                <key id="14" time="462" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="392.504" angle="0"/>
+                </key>
+                <key id="15" time="495" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="391.658" angle="0"/>
+                </key>
+                <key id="16" time="528" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="389.298" angle="0"/>
+                </key>
+                <key id="17" time="561" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="387.633" angle="0"/>
+                </key>
+                <key id="18" time="594" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="385.237" angle="0"/>
+                </key>
+                <key id="19" time="627" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="379.557" angle="0"/>
+                </key>
+                <key id="20" time="660" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="382.254" angle="0"/>
+                </key>
+                <key id="21" time="693" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="382.254" angle="0"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="machine_shadow" folder="1" file="0" abs_x="-3.257343" abs_y="13.615931" abs_pivot_x="0.500007" abs_pivot_y="0.500427" abs_angle="0" abs_scale_x="2.94" abs_scale_y="1.526" abs_a="1" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" name="libra_plate" folder="0" file="0" abs_x="-1.739189" abs_y="374.67578" abs_pivot_x="0.5" abs_pivot_y="0.25" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" name="libra_plate_1" folder="0" file="2" abs_x="240" abs_y="421.4" abs_pivot_x="0.5" abs_pivot_y="0.083333" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" name="libra_plate_2" folder="0" file="1" abs_x="-240" abs_y="421.4" abs_pivot_x="0.5" abs_pivot_y="0.083333" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" name="libra_base" folder="2" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.141667" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="6" key="0" z_index="4"/>
+                    <object_ref id="5" name="libra_item" folder="4" file="0" abs_x="241.62473" abs_y="515.5168" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="5" key="0" z_index="5"/>
+                    <object_ref id="6" name="libra_item_1" folder="3" file="0" abs_x="-245.10318" abs_y="513.9957" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="4" key="0" z_index="6"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="machine_shadow">
+                <key id="0" curve_type="instant">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="libra_plate">
+                <key id="0" curve_type="instant">
+                    <object folder="0" file="0" x="-1.739189" y="374.67578" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="libra_plate_1">
+                <key id="0" curve_type="instant">
+                    <object folder="0" file="2" x="240" y="421.4" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="libra_plate_2">
+                <key id="0" curve_type="instant">
+                    <object folder="0" file="1" x="-240" y="421.4" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="libra_item_1">
+                <key id="0" curve_type="instant">
+                    <object folder="3" file="0" x="-245.10318" y="513.9957" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="libra_item">
+                <key id="0" curve_type="instant">
+                    <object folder="4" file="0" x="241.62473" y="515.5168" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="libra_base">
+                <key id="0" curve_type="instant">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="2" name="place" length="660">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="machine_shadow" folder="1" file="0" abs_x="-3.257343" abs_y="13.615931" abs_pivot_x="0.500007" abs_pivot_y="0.500427" abs_angle="0" abs_scale_x="2.94" abs_scale_y="1.526" abs_a="1" timeline="4" key="0" z_index="0"/>
+                    <object_ref id="1" name="libra_plate" folder="0" file="0" abs_x="-1.739189" abs_y="500" abs_pivot_x="0.5" abs_pivot_y="0.25" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" name="libra_plate_1" folder="0" file="2" abs_x="240" abs_y="600.4" abs_pivot_x="0.5" abs_pivot_y="0.083333" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="5" key="0" z_index="2"/>
+                    <object_ref id="3" name="libra_plate_2" folder="0" file="1" abs_x="-240" abs_y="600.4" abs_pivot_x="0.5" abs_pivot_y="0.083333" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" name="libra_base" folder="2" file="0" abs_x="0" abs_y="50" abs_pivot_x="0.5" abs_pivot_y="0.141667" abs_angle="0" abs_scale_x="1" abs_scale_y="1.13" abs_a="1" timeline="6" key="0" z_index="4"/>
+                    <object_ref id="5" name="libra_item" folder="4" file="0" abs_x="241.62473" abs_y="515.5168" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="2" key="0" z_index="5"/>
+                    <object_ref id="6" name="libra_item_1" folder="3" file="0" abs_x="-245.10318" abs_y="513.9957" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="1" key="0" z_index="6"/>
+                </key>
+                <key id="1" time="429">
+                    <object_ref id="0" timeline="4" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="0" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="6" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="2" key="0" z_index="5"/>
+                    <object_ref id="6" timeline="1" key="0" z_index="6"/>
+                </key>
+                <key id="2" time="495">
+                    <object_ref id="0" timeline="4" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="0" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="2" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="6" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="2" key="0" z_index="5"/>
+                    <object_ref id="6" timeline="1" key="0" z_index="6"/>
+                </key>
+                <key id="3" time="660">
+                    <object_ref id="0" timeline="4" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="0" key="2" z_index="1"/>
+                    <object_ref id="2" timeline="5" key="3" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="2" z_index="3"/>
+                    <object_ref id="4" timeline="6" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="2" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="1" key="1" z_index="6"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="libra_plate">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="-1.739189" y="500" angle="0"/>
+                </key>
+                <key id="1" time="429" spin="0">
+                    <object folder="0" file="0" x="-1.739189" y="270" angle="0"/>
+                </key>
+                <key id="2" time="660" spin="0">
+                    <object folder="0" file="0" x="-1.739189" y="374.67578" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="libra_item_1">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="-245.10318" y="513.9957" angle="0"/>
+                </key>
+                <key id="1" time="660" spin="0">
+                    <object folder="3" file="0" x="-245.10318" y="513.9957" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="libra_item">
+                <key id="0" spin="0">
+                    <object folder="4" file="0" x="241.62473" y="515.5168" angle="0"/>
+                </key>
+                <key id="1" time="660" spin="0">
+                    <object folder="4" file="0" x="241.62473" y="515.5168" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="libra_plate_2">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-240" y="600.4" angle="0"/>
+                </key>
+                <key id="1" time="429" spin="0">
+                    <object folder="0" file="1" x="-240" y="400" angle="0"/>
+                </key>
+                <key id="2" time="660" spin="0">
+                    <object folder="0" file="1" x="-240" y="421.4" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="machine_shadow">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+                <key id="1" time="660" spin="0">
+                    <object folder="1" file="0" x="-3.257343" y="13.615931" angle="0" scale_x="2.94" scale_y="1.526"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="libra_plate_1">
+                <key id="0" spin="0">
+                    <object folder="0" file="2" x="240" y="600.4" angle="0"/>
+                </key>
+                <key id="1" time="429" spin="0">
+                    <object folder="0" file="2" x="240" y="400.38667" angle="0"/>
+                </key>
+                <key id="2" time="495" spin="0">
+                    <object folder="0" file="2" x="240" y="380" angle="0"/>
+                </key>
+                <key id="3" time="660" spin="0">
+                    <object folder="0" file="2" x="240" y="421.4" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="libra_base">
+                <key id="0" spin="0">
+                    <object folder="2" file="0" y="50" angle="0" scale_y="1.13"/>
+                </key>
+                <key id="1" time="429" spin="0">
+                    <object folder="2" file="0" angle="0" scale_y="0.95"/>
+                </key>
+                <key id="2" time="660" spin="0">
+                    <object folder="2" file="0" angle="0"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

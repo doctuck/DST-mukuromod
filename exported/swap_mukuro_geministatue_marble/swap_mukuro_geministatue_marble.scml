@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+	<folder id="0" name="swap_body">
+		<file id="0" name="swap_body/swap_body-6.png" width="412" height="551" pivot_x="0.57921743" pivot_y="0.04130894" />
+		<file id="1" name="swap_body/swap_body-7.png" width="418" height="567" pivot_x="0.81626797" pivot_y="0.051944047" />
+		<file id="2" name="swap_body/swap_body-8.png" width="411" height="551" pivot_x="0.45724598" pivot_y="0.042360604" />
+		<file id="3" name="swap_body/swap_body-9.png" width="386" height="549" pivot_x="0.48931348" pivot_y="0.029999495" />
+		<file id="4" name="swap_body/swap_body-10.png" width="411" height="551" pivot_x="0.6299985" pivot_y="0.018930197" />
+		<file id="5" name="swap_body/swap_body-11.png" width="411" height="551" pivot_x="0.6299985" pivot_y="0.018930197" />
+		<file id="6" name="swap_body/swap_body-12.png" width="411" height="551" pivot_x="0.6299985" pivot_y="0.018930197" />
+		<file id="7" name="swap_body/swap_body-13.png" width="412" height="523" pivot_x="0.54714805" pivot_y="0.08305448" />
+	</folder>
+	<entity id="0" name="swap_mukuro_geministatue_marble">
+		<animation id="0" name="idle" length="33" interval="33">
+			<mainline>
+				<key id="0" time="0">
+					<object_ref id="0" timeline="0" key="0" z_index="0" name="layer_name" />
+				</key>
+			</mainline>
+			<timeline id="0" name="layer_name">
+				<key id="0" time="0" spin="0">
+					<object folder="0" file="0" x="0" y="0" scale_x="1" scale_y="1" angle="0" />
+				</key>
+			</timeline>
+		</animation>
+	</entity>
+</spriter_data>

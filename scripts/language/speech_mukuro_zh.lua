@@ -217,7 +217,7 @@ return {
             NOTMASTERCHEF = "它不属于妾身。",		--翻找大厨沃利的箱子
             NOTAMERM = "总有办法能取出",          --鱼人部落附近随机刷新的箱子
             NOTSOULJARHANDLER = "唔呣？",  --翻沃托克斯箱子时
-            RESTRICTED = "吾不在乎",  --没有权限
+            RESTRICTED = "吾从不好奇里面有什么",  --没有权限
         },
         SADDLE = --上鞍
         {
@@ -309,7 +309,14 @@ return {
 			NOREIRYOKU = "灵力不够",
             NOITEM = "什么都没有",
             COOLDOWN = "冷却中",
+            NOELOAH = "妾身应先身着灵装",
 		},
+        CHARGE_FROM =	--尝试用避雷针充电
+        {
+            NOT_ENOUGH_CHARGE = "妾身无法使用存储的电能",
+            CHARGE_FULL = "竟然对妾身有用?!",
+        },
+
 		CHAI_BUNDLE = {    --动作CHAI_BUNDLE失败语音
 			GENERIC = "我做不到",
 			NOITEM = "里面是空的",
@@ -321,7 +328,9 @@ return {
 		NO_TECH = "看来需要更适合的工作台", --没有对应科技
 		NO_STATION = "我现在不能做这个", --没有停下来(人物要停下来才能制作东西)
 	},
-    ACTIONFAIL_GENERIC = "我做不到", --动作失败的通用语音
+	
+	ACTIONFAIL_GENERIC = "精灵的能力不是万能的，总有做不到的事", --动作失败的通用语音
+	ANNOUNCE_MUKURO_RATAIBU_PORTAL = "六儿想去哪就去哪",	--封解主传送出来时的语音
 	ANNOUNCE_BOAT_LEAK = "船漏水了",		--船漏水
 	ANNOUNCE_BOAT_SINK = "该用封解主离开了",		--船即将沉没
 	ANNOUNCE_DIG_DISEASE_WARNING = "...",		--挖起生病的植物
@@ -358,7 +367,7 @@ return {
 		GENERIC = "好吃",		--吃东西
 		PAINFUL = "这个不是吃的。",		--吃到会扣除生命值的食物
 		SPOILED = "唔, 好难吃...",		--吃腐烂食物
-		STALE = "唔？六儿不想吃这个。",		--吃黄色即将变红的食物
+		STALE = "唔…六儿不是很想吃不新鲜的",		--吃黄色即将变红的食物
 		INVALID = "食用此物是何居心？",		--拒吃
         YUCKY = "六儿肚子不舒服",		--吃红色快要腐烂的食物
         PREPARED = "很好吃的食物"   --吃到带有"好东西"标签的食物(似乎只有沃利能够触发这句语音)
@@ -407,14 +416,14 @@ return {
     ANNOUNCE_NOWARDROBEONFIRE = "着火了",		--橱柜着火
     ANNOUNCE_NODANGERGIFT = "没有时间拆礼物了, 周围有危险。",		--周围有危险的情况下打开礼物
     ANNOUNCE_NOMOUNTEDGIFT = "也许我应该先下来……",		--骑牛的时候打开礼物
-	ANNOUNCE_NODANGERSLEEP = "有人不想让六儿睡觉",		--危险, 不能睡觉
-	ANNOUNCE_NODAYSLEEP = "白日安眠",		--白天睡帐篷
+	ANNOUNCE_NODANGERSLEEP = "有人不想让妾身入睡",		--危险, 不能睡觉
+	ANNOUNCE_NODAYSLEEP = "白日安眠",		--白天试图睡帐篷
 	ANNOUNCE_NODAYSLEEP_CAVE = "唔呣…",		--洞穴里白天睡帐篷
 	ANNOUNCE_NOHUNGERSLEEP = "饿了睡不着",		--饿了无法睡觉
 	ANNOUNCE_NOSLEEPONFIRE = "着火了, 睡不了",		--营帐着火无法睡觉
-    ANNOUNCE_NODANGERSIESTA = "有人不想让六儿睡觉",		--危险, 不能午睡
-	ANNOUNCE_NONIGHTSIESTA = "这里也许更适合小憩",		--夜晚睡凉棚
-	ANNOUNCE_NONIGHTSIESTA_CAVE = "稍微小憩一下",		--在洞穴里夜晚睡凉棚
+    ANNOUNCE_NODANGERSIESTA = "有人不想让妾身入睡",		--危险, 不能午睡
+	ANNOUNCE_NONIGHTSIESTA = "这里也许更适合小憩，但不是现在",		--夜晚试图睡凉棚
+	ANNOUNCE_NONIGHTSIESTA_CAVE = "稍微小憩一下……不、太危险了",		--在洞穴里夜晚睡凉棚
 	ANNOUNCE_NOHUNGERSIESTA = "饿了睡不着",		--饱度不足无法午睡
 	ANNOUNCE_PECKED = "即便是动物，也不可饶恕",		--被小高鸟啄
 	ANNOUNCE_QUAKE = "地震还是空间震?",		--地震
@@ -429,6 +438,7 @@ return {
 	ANNOUNCE_TRAP_WENT_OFF = "何人在此埋伏？",		--触发陷阱（例如冬季陷阱）
 	ANNOUNCE_UNIMPLEMENTED = "我觉得还没完成",		--(暂无注释)
 	ANNOUNCE_WORMHOLE = "不如封解主。",		--跳虫洞出来时
+    --ANNOUNCE_WORMHOLE_SAMESPOT = "only_used_by_winona",   --薇洛娜的传送伞
 	--ANNOUNCE_TOWNPORTALTELEPORT = "",      --豪华传送
 	ANNOUNCE_CANFIX = "还有修复的可能",		--发现墙壁可以修理
 	ANNOUNCE_ACCOMPLISHMENT = "我会更加努力",		--获得成就(似乎是没被调用的废案)
@@ -645,11 +655,16 @@ return {
         YOSHINO_ELFZ = "反转",  --四糸乃的反转体灵装
         YOSHINO_SIRVON = "冰结傀儡·冻铠",          --四糸乃的特殊灵装——冰铠的特殊语音
         YOSHINO_MILKCOCO = "一杯牛奶可可,呼姆~味道不错",  --牛奶可可(四糸乃模组的新增料理)
-        YOSHINO_OYAKODON = "亲子丼...有些怀念",     --亲子丼(四糸乃模组的新增料理)
-        YOSHINO_CRYSTAL = "四糸乃灵力的来源, 它已经被过滤净化",       --灵结晶
-        YOSHINO_ANTICRYSTAL = "四糸乃灵力的来源,但这颗...它对人的侵蚀伤害很大",   --反灵结晶
+        YOSHINO_OYAKODON = "亲子丼...绝佳的料理",     --亲子丼(四糸乃模组的新增料理)
+        YOSHINO_CRYSTAL = "四糸乃灵力的来源, 它已经被过滤净化",       --四糸乃的灵结晶
+        YOSHINO_ANTICRYSTAL = "四糸乃灵力的来源,但这枚...它对人的侵蚀伤害很大",   --四糸乃的反灵结晶
         YOSHINO_ZADKIEL = "天使·冰结傀儡",
-    
+
+        --mukuro
+        MUKURO_MICHAEL = "呼姆…封解主~",    --检查封解主时，六喰的专属台词
+		MUKURO_TIPHERETH = "精灵灵力的来源，纯净的更易承受。",	--六喰的灵结晶
+		MUKURO_KAITUL = "精灵灵力的来源，它是未净化前的样子。",	--六喰的反灵结晶
+        
 
         MULTIPLAYER_PORTAL = "通过这个世界的大门",    --绚丽之门
         MULTIPLAYER_PORTAL_MOONROCK = "更加华丽的大门",   --天体传送门
@@ -737,7 +752,7 @@ return {
         {
             GENERIC = "你还好吗, %s?",					-- 检查其他不认识的玩家, 通用描述
             ATTACKER = "%s…也就这样了…",				-- 检查攻击者
-            MURDERER = "%s…你为什么要这么做",			-- 检查击杀者
+            MURDERER = "吾不屑与$s为伍。",				-- 检查击杀者
             REVIVER = "%s救了大家",						-- 检查复活自身或其他玩家的玩家
             GHOST = "一定有办法能帮助%s回到这个世界…",	-- 检查变成幽灵的玩家
             FIRESTARTER = "%s拥有火焰的魔法",			-- 检查放火的玩家
@@ -2248,7 +2263,7 @@ return {
 			BURNING = "燃烧中的树苗…",			-- 正在燃烧
 			WITHERED = "它干枯了…",				-- 枯萎了
 			GENERIC = "它在努力生长。",			-- 常态默认
-			PICKED = "也许下次吧，小树苗。",	-- 被采完了
+			PICKED = "还不是采收的时候",	-- 被采完了
 			--DISEASED = "它不再留恋这个世界...",		-- 物品名:"树苗"->生病了(已废弃的机制)
 			--DISEASING = "它在悬崖上...",		-- 物品名:"树苗"->正在生病(已废弃的机制)
 		},
@@ -5022,7 +5037,7 @@ return {
         YOTH_KNIGHTSTICK = "I'm hot to trot!",
         YOTH_CHAIR_ROCKING_ITEM = "It's a rocky ride!", -- The chair itself uses WOOD_CHAIR inspect states.--]]--
 
-        --[[--Hallowed Nights 2025(20025万圣夜)(没有写的必要)
+        --[[--Hallowed Nights 2025(20025万圣夜)(有空再写)
 		PUMPKINHAT =		-- 无面南瓜
 		{
 			GENERIC = "That's a hollow expression.",
@@ -5061,7 +5076,7 @@ return {
         },
         --]]
 		
-		 -- Crow Carnival 2026（鸦年华 2026年新增）
+		-- Crow Carnival 2026（鸦年华 2026年新增）
 
         CARNIVALGAME_GOLFGAME_KIT_EASY = "简单难度，障碍比较宽松。",			--初级高尔夫游戏套装
         CARNIVALGAME_GOLFGAME_KIT_MEDIUM = "标准的版本，可以试一试。",			--中级高尔夫游戏套装
@@ -5094,7 +5109,68 @@ return {
 
         CARNIVALGAME_GOLFPROP_FAN = "会把球吹去哪里？", -- fan that blows wind and pushes in a direction
 
+		-- Rifts 8
 
+        ROCKY_BOSS =		--岩石大师
+        {
+            GENERIC = "它有巨大的钳子！",		--常态默认
+            BOULDER = "石头上传来不安的气息",		--缩壳
+            ACID = "酸雨让它的结构发生了变化",			--酸雨下，硝石形态
+        },
+		ROCKY_BOSS_SHADOW = "它也反转了…?",	--枯萎岩石大师
+        BAT_BOSS =		--猎犬蝙蝠
+        {
+            GENERIC = "唔呣…不一样的蝙蝠",		--常态默认
+            ACID = "这场雨让它情绪不稳定",		--酸雨
+        },
+		BAT_BOSS_SHADOW = "它也反转了…?",	--枯萎猎犬蝙蝠
+
+        BATBOSSCAVE =		--巨蝠洞
+        {
+            GENERIC = "里面好像有东西",		--常态默认
+            VACANT = "空空如也",			--空置
+        },
+
+        WORM_BOSS_SHADOW = "它也反转了…?",		--枯萎洞穴巨虫
+
+        ARMOR_ROCKY = "这套护甲……就像它的皮肤",			--嶙峋甲壳
+        BAT_BOSSCORPSEHAT = "仅仅是看着就让妾身感到不适",		--蝙蝠帽
+
+        ATRIUM_RITUAL_ORGAN_ROCKY =		--枯萎钳爪
+        {
+            GENERIC = "这是战利品",		--常态默认
+            IN_RITUAL = "仪式所需的供品", -- 仪式中
+        },
+        ATRIUM_RITUAL_ORGAN_BAT =		--枯萎喉头
+        {
+            GENERIC = "这是战利品",		--常态默认
+            IN_RITUAL = "仪式所需的供品", -- 仪式中
+        },
+        ATRIUM_RITUAL_ORGAN_WORM =		--枯萎内脏
+        {
+            GENERIC = "这是战利品",		--常态默认
+            IN_RITUAL = "仪式所需的供品", -- 仪式中
+        },
+
+		CHARLIE_BOSS = "这样的发展不对…",		--藏影女王
+		SHROUDEN =			--暗影憎恶
+		{
+			GENERIC = "这样的发展不对…",				--二阶段大体型
+			PUDDLE = "那个眼睛…还是毁掉罢了",		-- 击杀后落在地上的眼睛
+		},
+
+        CHARLIEARENA_SPIKE = "想用这种东西阻碍妾身，哼！",	--绝望石矿苗（Boss技能版）
+
+        KING_CANE =		--国王魔杖
+        {
+            GENERIC = "是柄很厉害的权杖呢~",	--常态默认
+            EMPTY = "它需要一颗宝石", -- 空的，需要镶嵌宝石
+        },
+        QUEEN_TORCH = "它的火焰令人心神不静",		--女王火炬
+        
+        CHARLIEARENA_TELEPORTER = "嗯，出发前要做好准备",	--查理的竞技场传送器
+
+        MASK_CHARLIE_BOSSHAT = "这个也是战利品吗……",		--查理女王面容
     },
     DESCRIBE_GENERIC = "此为何物？",		--检查物品描述的缺省值
     DESCRIBE_TOODARK = "天色渐晚",			--天太黑

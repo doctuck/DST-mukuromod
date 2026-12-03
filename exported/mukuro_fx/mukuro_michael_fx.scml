@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+	<folder id="0" name="beam_cannon">
+		<file id="0" name="beam_cannon/beam_cannon-0.png" width="300" height="300" pivot_x="0.8377686" pivot_y="0.48492408" />
+		<file id="1" name="beam_cannon/beam_cannon-1.png" width="300" height="300" pivot_x="0.8401749" pivot_y="0.5162061" />
+		<file id="2" name="beam_cannon/beam_cannon-2.png" width="300" height="300" pivot_x="0.79612553" pivot_y="0.48208383" />
+		<file id="3" name="beam_cannon/beam_cannon-3.png" width="300" height="300" pivot_x="0.7726575" pivot_y="0.47962627" />
+		<file id="4" name="beam_cannon/beam_cannon-4.png" width="300" height="300" pivot_x="0.9562481" pivot_y="0.51873076" />
+	</folder>
+	<entity id="0" name="michael_beam">
+		<animation id="0" name="attack_ground" length="429" interval="33">
+			<mainline>
+				<key id="0" time="0">
+					<object_ref id="0" timeline="0" key="0" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="1" time="33">
+					<object_ref id="0" timeline="0" key="1" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="2" time="66">
+					<object_ref id="0" timeline="0" key="2" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="3" time="99">
+					<object_ref id="0" timeline="0" key="3" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="4" time="132">
+					<object_ref id="0" timeline="0" key="4" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="5" time="165">
+					<object_ref id="0" timeline="0" key="5" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="6" time="198">
+					<object_ref id="0" timeline="0" key="6" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="7" time="231">
+					<object_ref id="0" timeline="0" key="7" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="8" time="264">
+					<object_ref id="0" timeline="0" key="8" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="9" time="297">
+					<object_ref id="0" timeline="0" key="9" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="10" time="330">
+					<object_ref id="0" timeline="0" key="10" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="11" time="363">
+					<object_ref id="0" timeline="0" key="11" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="12" time="396">
+					<object_ref id="0" timeline="0" key="12" z_index="0" name="beam_cannon" />
+				</key>
+				<key id="13" time="429">
+					<object_ref id="0" timeline="0" key="13" z_index="0" name="beam_cannon" />
+				</key>
+			</mainline>
+			<timeline id="0" name="beam_cannon">
+				<key id="0" time="0" spin="0">
+					<object folder="0" file="0" x="10" y="2000" scale_x="1" scale_y="1" angle="-90" />
+				</key>
+				<key id="1" time="33" spin="0">
+					<object folder="0" file="1" x="10" y="1400" scale_x="4" scale_y="1" angle="-90" />
+				</key>
+				<key id="2" time="66" spin="0">
+					<object folder="0" file="1" x="20" y="800" scale_x="6" scale_y="2" angle="-90" />
+				</key>
+				<key id="3" time="99" spin="0">
+					<object folder="0" file="1" x="30" y="400" scale_x="8" scale_y="3" angle="-90" />
+				</key>
+				<key id="4" time="132" spin="0">
+					<object folder="0" file="1" x="40" y="150" scale_x="16" scale_y="4" angle="-90" />
+				</key>
+				<key id="5" time="165" spin="0">
+					<object folder="0" file="1" x="120" y="150" scale_x="16" scale_y="12" angle="-90" />
+				</key>
+				<key id="6" time="198" spin="0">
+					<object folder="0" file="1" x="160" y="140" scale_x="16" scale_y="16" angle="-90" />
+				</key>
+				<key id="7" time="231" spin="0">
+					<object folder="0" file="2" x="160" y="-160" scale_x="16" scale_y="16" angle="-90" />
+				</key>
+				<key id="8" time="264" spin="0">
+					<object folder="0" file="3" x="140" y="-560" scale_x="20" scale_y="16" angle="-90" />
+				</key>
+				<key id="9" time="297" spin="0">
+					<object folder="0" file="4" x="340" y="-0" scale_x="16" scale_y="18" angle="-90" />
+				</key>
+				<key id="10" time="330" spin="0">
+					<object folder="0" file="4" x="220" y="-0" scale_x="16" scale_y="12" angle="-90" />
+				</key>
+				<key id="11" time="363" spin="0">
+					<object folder="0" file="4" x="100" y="-0" scale_x="16" scale_y="6" angle="-90" />
+				</key>
+				<key id="12" time="396" spin="0">
+					<object folder="0" file="4" x="10" y="-0" scale_x="16" scale_y="1" angle="-90" />
+				</key>
+				<key id="13" time="429" spin="0">
+					<object folder="0" file="4" x="10" y="-0" scale_x="16" scale_y="-0.1" angle="-90.00006" />
+				</key>
+			</timeline>
+		</animation>
+	</entity>
+</spriter_data>

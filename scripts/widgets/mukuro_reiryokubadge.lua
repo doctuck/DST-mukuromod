@@ -67,14 +67,14 @@ function Mukuro_ReiryokuBadge:OnUpdate(dt)
 	end
 	local anim = "neutral"
 
-
 	--指示器动画的变化
 	if TheWorld.state.isfullmoon then
 		anim ="arrow_loop_increase"
 	end
-	if ThePlayer:HasTag("mukuro") and ThePlayer:HasTag("pause_three_dimensional") then
+	if ThePlayer:HasTag("mukuro") and ThePlayer._mukuro_seguva ~= nil and ThePlayer._mukuro_seguva:value() then
 		anim = "arrow_loop_decrease"
 	end
+
 	if self.arrowdir ~= anim then
         self.arrowdir = anim
         self.sanityarrow:GetAnimState():PlayAnimation(anim, true)

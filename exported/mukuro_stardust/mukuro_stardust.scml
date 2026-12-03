@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+	<folder id="0" name="stardust">
+		<file id="0" name="stardust/stardust-0.png" width="1024" height="1024" pivot_x="0.58956695" pivot_y="0.117618114" />
+	</folder>
+	<entity id="0" name="mukuro_stardust">
+		<animation id="0" name="idle" length="33" interval="33">
+			<mainline>
+				<key id="0" time="0">
+					<object_ref id="0" timeline="0" key="0" z_index="0" name="stardust" />
+				</key>
+			</mainline>
+			<timeline id="0" name="stardust">
+				<key id="0" time="0" spin="0" curve_type="instant">
+					<object folder="0" file="0" x="1.8092976" y="2.5626764" scale_x="0.20000002" scale_y="0.20000002" angle="-9.029818" />
+				</key>
+			</timeline>
+		</animation>
+	</entity>
+</spriter_data>

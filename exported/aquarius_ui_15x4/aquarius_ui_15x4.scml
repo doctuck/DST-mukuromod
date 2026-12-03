@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
+    <folder id="0" name="frame">
+        <file id="0" name="frame/frame-0.png" width="1264" height="421" pivot_x="0.506802" pivot_y="0.400846"/>
+    </folder>
+    <entity id="0" name="aquarius_ui_15x4">
+        <animation id="0" name="close" length="132">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="layer 1" folder="0" file="0" abs_x="0" abs_y="-17" abs_pivot_x="0.506802" abs_pivot_y="0.400846" abs_angle="0" abs_scale_x="1" abs_scale_y="0.934753" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="33">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                </key>
+                <key id="2" time="66">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                </key>
+                <key id="3" time="99">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                </key>
+                <key id="4" time="132"/>
+            </mainline>
+            <timeline id="0" name="layer 1">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_y="0.934753"/>
+                </key>
+                <key id="1" time="33" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_y="0.846608"/>
+                </key>
+                <key id="2" time="66" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_y="0.57546"/>
+                </key>
+                <key id="3" time="99" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_y="0.051514"/>
+                </key>
+                <key id="4" time="132" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_y="0.051514"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="open" length="198">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="layer 1" folder="0" file="0" abs_x="0" abs_y="-17" abs_pivot_x="0.506802" abs_pivot_y="0.400846" abs_angle="0" abs_scale_x="1" abs_scale_y="0.075928" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="33">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                </key>
+                <key id="2" time="66">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                </key>
+                <key id="3" time="99">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                </key>
+                <key id="4" time="132">
+                    <object_ref id="0" timeline="0" key="4" z_index="0"/>
+                </key>
+                <key id="5" time="165">
+                    <object_ref id="0" timeline="0" key="5" z_index="0"/>
+                </key>
+                <key id="6" time="198">
+                    <object_ref id="0" timeline="0" key="6" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="layer 1">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_y="0.075928"/>
+                </key>
+                <key id="1" time="33" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_x="1.01954" scale_y="0.290427"/>
+                </key>
+                <key id="2" time="66" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_x="1.086836" scale_y="1.02919"/>
+                </key>
+                <key id="3" time="99" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_x="1.035325" scale_y="1.011729"/>
+                </key>
+                <key id="4" time="132" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_x="1.008666" scale_y="1.002693"/>
+                </key>
+                <key id="5" time="165" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_y="0.999756"/>
+                </key>
+                <key id="6" time="198" spin="0">
+                    <object folder="0" file="0" y="-17" angle="0" scale_y="0.999756"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

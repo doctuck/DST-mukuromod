@@ -1,4 +1,4 @@
-
+local ModLanguage = TUNING.MUKUROCONFIG.modlanguage
 -- 人物皮肤
 local function MakeMUKUROSkin(name, data, notemp, free)
 	local d = {}
@@ -60,9 +60,9 @@ end
 }--]]
 
 MakeMUKUROSkin("mukuro_none", {
-	name = "星宫六喰", -- 皮肤的名称
-	des = "六喰的休闲衣装", -- 皮肤界面的描述
-	quotes = "六儿想回太空...", -- 选人界面的描述
+	name = ModLanguage and "星宫六喰" or "Hoshimiya_Mukuro", -- 皮肤的名称
+	des = ModLanguage and "六喰的休闲衣装" or "Mukuro's casual attire.", -- 皮肤界面的描述
+	quotes = STRINGS.CHARACTER_QUOTES.mukuro, -- 选人界面的描述
 	rarity = "经典", -- 稀有度 官方不存在的珍惜度则直接覆盖字符串
 	rarityorder = 1, -- 稀有度的排序 用于按优先级排序 基本没啥用
 	raritycorlor = { 153 / 255, 255 / 255, 255 / 255, 1 }, -- 稀有度的字体颜色（{R,G,B,A}

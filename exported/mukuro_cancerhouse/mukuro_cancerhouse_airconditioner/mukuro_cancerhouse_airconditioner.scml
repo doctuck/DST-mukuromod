@@ -1,0 +1,1074 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
+    <folder id="0" name="airconditioner">
+        <file id="0" name="airconditioner/airconditioner-0.png" width="240" height="360" pivot_x="0.5" pivot_y="0.138889"/>
+        <file id="1" name="airconditioner/airconditioner-1.png" width="240" height="360" pivot_x="0.5" pivot_y="0.138889"/>
+        <file id="2" name="airconditioner/airconditioner-2.png" width="240" height="360" pivot_x="0.5" pivot_y="0.138889"/>
+        <file id="3" name="airconditioner/airconditioner-3.png" width="240" height="360" pivot_x="0.5" pivot_y="0.138889"/>
+    </folder>
+    <folder id="1" name="coldair_fx">
+        <file id="0" name="coldair_fx/coldair_fx-0.png" width="64" height="64" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="1" name="coldair_fx/coldair_fx-1.png" width="64" height="64" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="2" name="coldair_fx/coldair_fx-2.png" width="64" height="64" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <entity id="0" name="aircondition">
+        <animation id="0" name="idle_loop" length="2013">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="airconditioner" folder="0" file="3" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.138889" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" name="coldair_fx-0" folder="1" file="0" abs_x="-4" abs_y="211" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.1" abs_scale_y="0.1" abs_a="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" name="coldair_fx-0_1" folder="1" file="0" abs_x="21.071362" abs_y="207.377875" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.2" abs_scale_y="0.2" abs_a="1" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" name="coldair_fx-0_2" folder="1" file="0" abs_x="14.971938" abs_y="186.923077" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" name="coldair_fx-2" folder="1" file="2" abs_x="12.637363" abs_y="200" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.1" abs_scale_y="0.1" abs_a="1" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" name="coldair_fx-2_000" folder="1" file="2" abs_x="2.197802" abs_y="171.978022" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.4" abs_scale_y="0.4" abs_a="1" timeline="5" key="0" z_index="5"/>
+                    <object_ref id="6" name="coldair_fx-2_001" folder="1" file="2" abs_x="35.164835" abs_y="184.065934" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.5" abs_scale_y="0.5" abs_a="1" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" name="coldair_fx-0_3" folder="1" file="0" abs_x="25.274725" abs_y="164.835165" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.4" abs_scale_y="0.4" abs_a="1" timeline="7" key="0" z_index="7"/>
+                    <object_ref id="8" name="coldair_fx-0_4" folder="1" file="0" abs_x="64.285714" abs_y="172.527473" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.4" abs_scale_y="0.4" abs_a="1" timeline="8" key="0" z_index="8"/>
+                    <object_ref id="9" name="coldair_fx-2_002" folder="1" file="2" abs_x="51.648352" abs_y="146.153846" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.2" abs_scale_y="0.2" abs_a="1" timeline="9" key="0" z_index="9"/>
+                    <object_ref id="10" name="coldair_fx-0_5" folder="1" file="0" abs_x="42.09608" abs_y="167.671518" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="10" key="0" z_index="10"/>
+                    <object_ref id="11" name="coldair_fx-0_6" folder="1" file="1" abs_x="21" abs_y="134" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.2" abs_scale_y="0.2" abs_a="1" timeline="11" key="0" z_index="11"/>
+                    <object_ref id="12" name="coldair_fx-0_7" folder="1" file="0" abs_x="46" abs_y="201" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="12" key="0" z_index="12"/>
+                    <object_ref id="13" name="coldair_fx-2_003" folder="1" file="2" abs_x="20" abs_y="225" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.1" abs_scale_y="0.1" abs_a="1" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="1" time="99">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="0" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="0" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="0" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="1" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="0" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="0" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="0" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="2" time="132">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="0" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="0" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="0" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="2" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="0" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="0" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="0" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="3" time="165">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="0" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="0" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="1" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="0" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="4" time="198">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="0" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="0" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="0" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="5" time="231">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="1" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="0" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="0" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="6" time="396">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="1" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="0" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="1" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="7" time="594">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="0" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="1" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="1" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="8" time="726">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="0" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="1" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="1" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="9" time="858">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="0" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="1" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="1" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="0" z_index="13"/>
+                </key>
+                <key id="10" time="990">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="1" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="1" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="2" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="11" time="1023">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="1" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="12" time="1056">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="2" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="13" time="1089">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="1" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="3" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="14" time="1122">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="2" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="15" time="1155">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="1" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="2" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="16" time="1297">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="2" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="17" time="1330">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="1" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="18" time="1485">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="1" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="19" time="1518">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="2" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="20" time="1551">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="1" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="3" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="21" time="1716">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="2" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="2" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="3" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="22" time="1749">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="2" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="3" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="3" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="23" time="1848">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="3" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="3" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="3" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="24" time="1881">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="4" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="3" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="3" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="1" z_index="13"/>
+                </key>
+                <key id="25" time="1980">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="2" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="4" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="3" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="3" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="3" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="2" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="3" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="3" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="4" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="3" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="3" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="3" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="2" z_index="13"/>
+                </key>
+                <key id="26" time="2013">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="3" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="5" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="4" z_index="3"/>
+                    <object_ref id="4" timeline="4" key="4" z_index="4"/>
+                    <object_ref id="5" timeline="5" key="4" z_index="5"/>
+                    <object_ref id="6" timeline="6" key="3" z_index="6"/>
+                    <object_ref id="7" timeline="7" key="4" z_index="7"/>
+                    <object_ref id="8" timeline="8" key="4" z_index="8"/>
+                    <object_ref id="9" timeline="9" key="5" z_index="9"/>
+                    <object_ref id="10" timeline="10" key="4" z_index="10"/>
+                    <object_ref id="11" timeline="11" key="4" z_index="11"/>
+                    <object_ref id="12" timeline="12" key="4" z_index="12"/>
+                    <object_ref id="13" timeline="13" key="3" z_index="13"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="airconditioner">
+                <key id="0" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="1" time="2013" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="coldair_fx-0">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="-4" y="211" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="1" time="990" spin="0">
+                    <object folder="1" file="0" x="15.1067" y="178.493797" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="1980" curve_type="instant">
+                    <object folder="1" file="0" x="31.437774" y="144.772841" angle="0" scale_x="0.112903" scale_y="0.112903"/>
+                </key>
+                <key id="3" time="2013" spin="0">
+                    <object folder="1" file="0" x="-4" y="211" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="coldair_fx-0_1">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="21.071362" y="207.377875" angle="0" scale_x="0.2" scale_y="0.2"/>
+                </key>
+                <key id="1" time="858" spin="0">
+                    <object folder="1" file="0" x="36.362375" y="199.131633" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="1716" spin="0">
+                    <object folder="1" file="0" x="65.775954" y="183.906683" angle="0" scale_x="0.153333" scale_y="0.153333"/>
+                </key>
+                <key id="3" time="1848" curve_type="instant">
+                    <object folder="1" file="0" x="70.280808" y="181.930553" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="4" time="1881" spin="0">
+                    <object folder="1" file="0" x="15.19462" y="212.185264" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="5" time="2013" spin="0">
+                    <object folder="1" file="0" x="21.07136" y="207.37787" angle="0" scale_x="0.2" scale_y="0.2"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="coldair_fx-0_2">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="14.971938" y="186.923077" angle="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+                <key id="1" time="726" spin="0">
+                    <object folder="1" file="0" x="24.188528" y="170.102801" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="1716" curve_type="instant">
+                    <object folder="1" file="0" x="37.605756" y="136.958525" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="3" time="1749" spin="0">
+                    <object folder="1" file="0" x="12.951378" y="190.875576" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="4" time="2013" spin="0">
+                    <object folder="1" file="0" x="14.971938" y="186.923077" angle="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="coldair_fx-2">
+                <key id="0">
+                    <object folder="1" file="2" x="12.637363" y="200" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="1" time="858">
+                    <object folder="1" file="2" x="28.753868" y="183.68932" angle="60" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="1485">
+                    <object folder="1" file="2" x="40.497997" y="169.765837" angle="210" scale_x="0.3" scale_y="0.3"/>
+                </key>
+                <key id="3" time="1980">
+                    <object folder="1" file="2" x="52.242127" y="155.842354" angle="345" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="4" time="2013" spin="0">
+                    <object folder="1" file="2" x="12.637363" y="200" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="coldair_fx-2_000">
+                <key id="0" spin="0">
+                    <object folder="1" file="2" x="2.197802" y="171.978022" angle="0" scale_x="0.4" scale_y="0.4"/>
+                </key>
+                <key id="1" time="165" spin="0">
+                    <object folder="1" file="2" x="5.366216" y="168.55913" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="1297" curve_type="instant">
+                    <object folder="1" file="2" x="12.25129" y="130.067515" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="3" time="1330" spin="0">
+                    <object folder="1" file="2" x="-13.163075" y="198.023316" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="4" time="2013" spin="0">
+                    <object folder="1" file="2" x="2.197802" y="171.978022" angle="0" scale_x="0.4" scale_y="0.4"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="coldair_fx-2_001">
+                <key id="0" spin="0">
+                    <object folder="1" file="2" x="35.164835" y="184.065934" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="1" time="990" curve_type="instant">
+                    <object folder="1" file="2" x="53.134852" y="157.640412" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="2" time="1023" spin="0">
+                    <object folder="1" file="2" x="11.715092" y="206.934448" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="3" time="2013" spin="0">
+                    <object folder="1" file="2" x="35.164835" y="184.065934" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+            </timeline>
+            <timeline id="7" name="coldair_fx-0_3">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="25.274725" y="164.835165" angle="0" scale_x="0.4" scale_y="0.4"/>
+                </key>
+                <key id="1" time="165" spin="0">
+                    <object folder="1" file="0" x="27.845689" y="160.550186" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="1122" curve_type="instant">
+                    <object folder="1" file="0" x="46.543906" y="126.396026" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="3" time="1155" spin="0">
+                    <object folder="1" file="0" x="-3.952374" y="182.422739" angle="0" scale_x="0.111111" scale_y="0.111111"/>
+                </key>
+                <key id="4" time="2013" spin="0">
+                    <object folder="1" file="0" x="25.274725" y="164.835165" angle="0" scale_x="0.4" scale_y="0.4"/>
+                </key>
+            </timeline>
+            <timeline id="8" name="coldair_fx-0_4">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="64.285714" y="172.527473" angle="0" scale_x="0.4" scale_y="0.4"/>
+                </key>
+                <key id="1" time="231" spin="0">
+                    <object folder="1" file="0" x="67.815126" y="169.390218" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="1056" curve_type="instant">
+                    <object folder="1" file="0" x="100.590134" y="143.481278" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="3" time="1089" spin="0">
+                    <object folder="1" file="0" x="35.458418" y="190.723995" angle="0" scale_x="0.11" scale_y="0.11"/>
+                </key>
+                <key id="4" time="2013" spin="0">
+                    <object folder="1" file="0" x="64.285714" y="172.527473" angle="0" scale_x="0.4" scale_y="0.4"/>
+                </key>
+            </timeline>
+            <timeline id="9" name="coldair_fx-2_002">
+                <key id="0" spin="0">
+                    <object folder="1" file="2" x="51.648352" y="146.153846" angle="0" scale_x="0.2" scale_y="0.2"/>
+                </key>
+                <key id="1" time="99" spin="0">
+                    <object folder="1" file="2" x="53.694388" y="138.481212" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="2" time="132" curve_type="instant">
+                    <object folder="1" file="2" x="10.214381" y="209.564655" angle="0" scale_x="0.101724" scale_y="0.101724"/>
+                </key>
+                <key id="3" time="165" spin="0">
+                    <object folder="1" file="2" x="10.214381" y="209.564655" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="4" time="1122" spin="0">
+                    <object folder="1" file="2" x="32.021734" y="176.190545" angle="0" scale_x="0.45" scale_y="0.45"/>
+                </key>
+                <key id="5" time="2013" spin="0">
+                    <object folder="1" file="2" x="51.648352" y="146.153846" angle="0" scale_x="0.2" scale_y="0.2"/>
+                </key>
+            </timeline>
+            <timeline id="10" name="coldair_fx-0_5">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="42.09608" y="167.671518" angle="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+                <key id="1" time="594" spin="0">
+                    <object folder="1" file="0" x="51.59808" y="153.619253" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="1518" curve_type="instant">
+                    <object folder="1" file="0" x="72.38379" y="131.960515" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="3" time="1551" spin="0">
+                    <object folder="1" file="0" x="23.690803" y="182.585623" angle="0" scale_x="0.113333" scale_y="0.113333"/>
+                </key>
+                <key id="4" time="2013" spin="0">
+                    <object folder="1" file="0" x="42.09608" y="167.671518" angle="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+            <timeline id="11" name="coldair_fx-0_6">
+                <key id="0" spin="0">
+                    <object folder="1" file="1" x="21" y="134" angle="0" scale_x="0.2" scale_y="0.2"/>
+                </key>
+                <key id="1" time="165" curve_type="instant">
+                    <object folder="1" file="1" x="26.032075" y="129.394119" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="2" time="198" spin="0">
+                    <object folder="1" file="1" x="-21.322313" y="187.764343" angle="0" scale_x="0.101786" scale_y="0.101786"/>
+                </key>
+                <key id="3" time="1297" spin="0">
+                    <object folder="1" file="1" x="19.079897" y="148.334922" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="4" time="2013" spin="0">
+                    <object folder="1" file="1" x="21" y="134" angle="0" scale_x="0.2" scale_y="0.2"/>
+                </key>
+            </timeline>
+            <timeline id="12" name="coldair_fx-0_7">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="46" y="201" angle="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+                <key id="1" time="396" spin="0">
+                    <object folder="1" file="0" x="62.923077" y="187.552612" angle="0" scale_x="0.5" scale_y="0.5"/>
+                </key>
+                <key id="2" time="990" curve_type="instant">
+                    <object folder="1" file="0" x="78.929172" y="173.52726" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="3" time="1023" spin="0">
+                    <object folder="1" file="0" x="5.469454" y="226.844796" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="4" time="2013" spin="0">
+                    <object folder="1" file="0" x="46" y="201" angle="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+            <timeline id="13" name="coldair_fx-2_003">
+                <key id="0">
+                    <object folder="1" file="2" x="20" y="225" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+                <key id="1" time="990">
+                    <object folder="1" file="2" x="52.592593" y="177.222222" angle="180" scale_x="0.4" scale_y="0.4"/>
+                </key>
+                <key id="2" time="1980" curve_type="instant">
+                    <object folder="1" file="2" x="82.911044" y="137.669914" angle="357.096774" scale_x="0.109677" scale_y="0.109677"/>
+                </key>
+                <key id="3" time="2013" spin="0">
+                    <object folder="1" file="2" x="20" y="225" angle="0" scale_x="0.1" scale_y="0.1"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="open" length="1023">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="airconditioner" folder="0" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.138889" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="33">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                </key>
+                <key id="2" time="66">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                </key>
+                <key id="3" time="99">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                </key>
+                <key id="4" time="132">
+                    <object_ref id="0" timeline="0" key="4" z_index="0"/>
+                </key>
+                <key id="5" time="165">
+                    <object_ref id="0" timeline="0" key="5" z_index="0"/>
+                </key>
+                <key id="6" time="198">
+                    <object_ref id="0" timeline="0" key="6" z_index="0"/>
+                </key>
+                <key id="7" time="231">
+                    <object_ref id="0" timeline="0" key="7" z_index="0"/>
+                </key>
+                <key id="8" time="264">
+                    <object_ref id="0" timeline="0" key="8" z_index="0"/>
+                </key>
+                <key id="9" time="297">
+                    <object_ref id="0" timeline="0" key="9" z_index="0"/>
+                </key>
+                <key id="10" time="330">
+                    <object_ref id="0" timeline="0" key="10" z_index="0"/>
+                </key>
+                <key id="11" time="363">
+                    <object_ref id="0" timeline="0" key="11" z_index="0"/>
+                </key>
+                <key id="12" time="396">
+                    <object_ref id="0" timeline="0" key="12" z_index="0"/>
+                </key>
+                <key id="13" time="429">
+                    <object_ref id="0" timeline="0" key="13" z_index="0"/>
+                </key>
+                <key id="14" time="462">
+                    <object_ref id="0" timeline="0" key="14" z_index="0"/>
+                </key>
+                <key id="15" time="495">
+                    <object_ref id="0" timeline="0" key="15" z_index="0"/>
+                </key>
+                <key id="16" time="528">
+                    <object_ref id="0" timeline="0" key="16" z_index="0"/>
+                </key>
+                <key id="17" time="561">
+                    <object_ref id="0" timeline="0" key="17" z_index="0"/>
+                </key>
+                <key id="18" time="594">
+                    <object_ref id="0" timeline="0" key="18" z_index="0"/>
+                </key>
+                <key id="19" time="627">
+                    <object_ref id="0" timeline="0" key="19" z_index="0"/>
+                </key>
+                <key id="20" time="660">
+                    <object_ref id="0" timeline="0" key="20" z_index="0"/>
+                </key>
+                <key id="21" time="693">
+                    <object_ref id="0" timeline="0" key="21" z_index="0"/>
+                </key>
+                <key id="22" time="726">
+                    <object_ref id="0" timeline="0" key="22" z_index="0"/>
+                </key>
+                <key id="23" time="759">
+                    <object_ref id="0" timeline="0" key="23" z_index="0"/>
+                </key>
+                <key id="24" time="792">
+                    <object_ref id="0" timeline="0" key="24" z_index="0"/>
+                </key>
+                <key id="25" time="825">
+                    <object_ref id="0" timeline="0" key="25" z_index="0"/>
+                </key>
+                <key id="26" time="858">
+                    <object_ref id="0" timeline="0" key="26" z_index="0"/>
+                </key>
+                <key id="27" time="891">
+                    <object_ref id="0" timeline="0" key="27" z_index="0"/>
+                </key>
+                <key id="28" time="924">
+                    <object_ref id="0" timeline="0" key="28" z_index="0"/>
+                </key>
+                <key id="29" time="957">
+                    <object_ref id="0" timeline="0" key="29" z_index="0"/>
+                </key>
+                <key id="30" time="990">
+                    <object_ref id="0" timeline="0" key="30" z_index="0"/>
+                </key>
+                <key id="31" time="1023">
+                    <object_ref id="0" timeline="0" key="31" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="airconditioner">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="1" time="33" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="2" time="66" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="3" time="99" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="4" time="132" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="5" time="165" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="6" time="198" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="7" time="231" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="8" time="264" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="9" time="297" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="10" time="330" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="11" time="363" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="12" time="396" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="13" time="429" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="14" time="462" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="15" time="495" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="16" time="528" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="17" time="561" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="18" time="594" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="19" time="627" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="20" time="660" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="21" time="693" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="22" time="726" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="23" time="759" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="24" time="792" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="25" time="825" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="26" time="858" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="27" time="891" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="28" time="924" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="29" time="957" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="30" time="990" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="31" time="1023" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="2" name="close" length="1023">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="airconditioner" folder="0" file="3" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.138889" abs_angle="0" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="33">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                </key>
+                <key id="2" time="66">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                </key>
+                <key id="3" time="99">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                </key>
+                <key id="4" time="132">
+                    <object_ref id="0" timeline="0" key="4" z_index="0"/>
+                </key>
+                <key id="5" time="165">
+                    <object_ref id="0" timeline="0" key="5" z_index="0"/>
+                </key>
+                <key id="6" time="198">
+                    <object_ref id="0" timeline="0" key="6" z_index="0"/>
+                </key>
+                <key id="7" time="231">
+                    <object_ref id="0" timeline="0" key="7" z_index="0"/>
+                </key>
+                <key id="8" time="264">
+                    <object_ref id="0" timeline="0" key="8" z_index="0"/>
+                </key>
+                <key id="9" time="297">
+                    <object_ref id="0" timeline="0" key="9" z_index="0"/>
+                </key>
+                <key id="10" time="330">
+                    <object_ref id="0" timeline="0" key="10" z_index="0"/>
+                </key>
+                <key id="11" time="363">
+                    <object_ref id="0" timeline="0" key="11" z_index="0"/>
+                </key>
+                <key id="12" time="396">
+                    <object_ref id="0" timeline="0" key="12" z_index="0"/>
+                </key>
+                <key id="13" time="429">
+                    <object_ref id="0" timeline="0" key="13" z_index="0"/>
+                </key>
+                <key id="14" time="462">
+                    <object_ref id="0" timeline="0" key="14" z_index="0"/>
+                </key>
+                <key id="15" time="495">
+                    <object_ref id="0" timeline="0" key="15" z_index="0"/>
+                </key>
+                <key id="16" time="528">
+                    <object_ref id="0" timeline="0" key="16" z_index="0"/>
+                </key>
+                <key id="17" time="561">
+                    <object_ref id="0" timeline="0" key="17" z_index="0"/>
+                </key>
+                <key id="18" time="594">
+                    <object_ref id="0" timeline="0" key="18" z_index="0"/>
+                </key>
+                <key id="19" time="627">
+                    <object_ref id="0" timeline="0" key="19" z_index="0"/>
+                </key>
+                <key id="20" time="660">
+                    <object_ref id="0" timeline="0" key="20" z_index="0"/>
+                </key>
+                <key id="21" time="693">
+                    <object_ref id="0" timeline="0" key="21" z_index="0"/>
+                </key>
+                <key id="22" time="726">
+                    <object_ref id="0" timeline="0" key="22" z_index="0"/>
+                </key>
+                <key id="23" time="759">
+                    <object_ref id="0" timeline="0" key="23" z_index="0"/>
+                </key>
+                <key id="24" time="792">
+                    <object_ref id="0" timeline="0" key="24" z_index="0"/>
+                </key>
+                <key id="25" time="825">
+                    <object_ref id="0" timeline="0" key="25" z_index="0"/>
+                </key>
+                <key id="26" time="858">
+                    <object_ref id="0" timeline="0" key="26" z_index="0"/>
+                </key>
+                <key id="27" time="891">
+                    <object_ref id="0" timeline="0" key="27" z_index="0"/>
+                </key>
+                <key id="28" time="924">
+                    <object_ref id="0" timeline="0" key="28" z_index="0"/>
+                </key>
+                <key id="29" time="957">
+                    <object_ref id="0" timeline="0" key="29" z_index="0"/>
+                </key>
+                <key id="30" time="990">
+                    <object_ref id="0" timeline="0" key="30" z_index="0"/>
+                </key>
+                <key id="31" time="1023">
+                    <object_ref id="0" timeline="0" key="31" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="airconditioner">
+                <key id="0" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="1" time="33" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="2" time="66" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="3" time="99" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="4" time="132" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="5" time="165" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="6" time="198" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="7" time="231" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="8" time="264" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="9" time="297" spin="0">
+                    <object folder="0" file="3" angle="0"/>
+                </key>
+                <key id="10" time="330" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="11" time="363" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="12" time="396" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="13" time="429" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="14" time="462" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="15" time="495" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="16" time="528" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="17" time="561" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="18" time="594" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="19" time="627" spin="0">
+                    <object folder="0" file="2" angle="0"/>
+                </key>
+                <key id="20" time="660" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="21" time="693" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="22" time="726" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="23" time="759" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="24" time="792" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="25" time="825" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="26" time="858" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="27" time="891" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="28" time="924" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="29" time="957" spin="0">
+                    <object folder="0" file="1" angle="0"/>
+                </key>
+                <key id="30" time="990" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+                <key id="31" time="1023" spin="0">
+                    <object folder="0" file="0" angle="0"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

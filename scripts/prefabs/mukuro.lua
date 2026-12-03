@@ -7,36 +7,47 @@ local asset = {
 }
 
 
-
-local prefabs = {}-- "mukuro_tiphereth" } --加载引用其他预设物
-local start_inv = {}-- "mukuro_michael" }    --加载初始物品
+local prefabs = {"mukuro_tiphereth" } --加载引用其他预设物
+local start_inv = {"mukuro_michael" }    --加载初始物品
 
 
 --这个函数将在服务器和客户端都会执行
 local function common_postinit(inst)
-    inst.MiniMapEntity:SetIcon("map_mukuro.tex") --小地图显示
-    inst:AddTag("mukuro")                        --增加人物标签
-    inst:AddTag("reader")                        --可读书
+    inst.MiniMapEntity:SetIcon("map_mukuro.tex")--小地图显示
+    inst:AddTag("mukuro")						--增加人物标签
+    inst:AddTag("reader")						--可读书
+	inst:AddTag("doctuckos_mod_elf")			--模组的精灵分类标签，用于自己的模组人物联动识别
+    --inst:AddTag("bookbuilder")	--可制作书
+    inst:AddTag("nowormholesanityloss")	--跳虫洞不扣理智
 end
 
 --复活时事件
 local function OnBecamehuman(inst, data)
     -- 设置人物的额外移速（1表示1倍于wilson或1倍于基础速度）
     inst.components.locomotor:SetExternalSpeedMultiplier(inst, "mukuro_speed", 1.0)
-    --如果从灵结晶复活，则完全恢复
+    --如果从灵结晶复活，则除饥饿值外完全恢复（包括缺少的生命上限）
     if data ~= nil and data.data == "bycrystal" then
+		if inst.components.health:GetPenaltyPercent() > 0 then
+			inst.components.health:DeltaPenalty(-inst.components.health:GetPenaltyPercent())
+		end
         inst.components.health:SetPercent(1)
-        inst.components.hunger:SetPercent(1)
-        --inst.components.mukuro_reiryoku:DoDelta(TUNING.MUKUROCONFIG.max_spiritual_energy)
+        --inst.components.hunger:SetPercent(1)
+        inst.components.mukuro_reiryoku:DoDelta(TUNING.MUKUROCONFIG.max_spiritual_energy)
         inst:DoTaskInTime(3, function() inst.components.sanity:DoDelta(TUNING.MUKURO_SANITY) end)
     end
+
+	inst:DoTaskInTime(2.8, function ()
+		if inst._mukuro_seguva ~= nil and inst._mukuro_seguva:value() then
+			inst:PushEvent("pause_mukuro_state",{seguva = true})
+		end
+	end)
 
 end
 --死亡时的事件
 local function OnBecameghost(inst)
     -- 变成鬼魂的时候移除速度修正
     inst.components.locomotor:SetExternalSpeedMultiplier(inst, "mukuro_speed", 1.1)
-    --inst.components.talker:Say(STRINGS.CHARACTERS.MUKURO.ANNOUNCE_BECOMEGHOST)
+    inst.components.talker:Say(STRINGS.CHARACTERS.MUKURO.ANNOUNCE_BECOMEGHOST)
     
     if inst.deathdropprefab ~= nil then --生成提前预设好的掉落物
         local skel = SpawnPrefab(inst.deathdropprefab)
@@ -77,6 +88,8 @@ local function master_postinit(inst)
     inst:AddTag("mukuro")    --增加人物标签
     --inst:AddTag("deergemresistance")			--免疫宝石鹿法阵效果
     inst:AddTag("reader")   --可读书
+    --inst:AddTag("bookbuilder")  --可制作书
+    inst:AddTag("nowormholesanityloss") --跳虫洞不扣理智
 
     -- 三维
     inst.components.health:SetMaxHealth(TUNING.MUKURO_HEALTH)                       --生命
@@ -87,11 +100,11 @@ local function master_postinit(inst)
     --inst.components.combat:SetRange(10, 10)                                        --设置基础攻击范围和命中范围
     inst.components.health.absorb = 0                                                --防御系数,absorb = 1时抵抗百分之百的伤害，即免疫，为负数则表示所受伤害增加。
     inst.components.hunger.hungerrate = TUNING.WILSON_HUNGER_RATE                    --饥饿速度，每天(1.0*75)
-    --inst.components.foodaffinity:AddPrefabAffinity("taro_yokan", TUNING.AFFINITY_15_CALORIES_HUGE)        --最喜欢的食物是芋羊羹
+    inst.components.foodaffinity:AddPrefabAffinity("mukurofood_taroyokan", TUNING.AFFINITY_15_CALORIES_HUGE)        --最喜欢的食物是芋羊羹
     --inst.components.temperature.mintemp = -10                                         --设置最低温度为-10
     --inst.components.temperature.overheattemp = 60                                    --炎热抗性，默认是70
     inst.skeleton_prefab = nil                                                       --死亡不掉落骨架
-    --inst.deathdropprefab = "mukuro_tiphereth"                                         --死亡掉落灵结晶
+    inst.deathdropprefab = "mukuro_tiphereth"                                         --死亡掉落灵结晶
     --inst.components.builder.science_bonus = 1                                        --自带科技一本
     --inst.components.builder.magic_bonus = 2                                          --自带魔法一本
     --inst.components.damagetypebonus:AddBonus('lunar_aligned', inst, 1.1, 'mukuro_shadowbonus')--对月亮阵营生物伤害增加10%

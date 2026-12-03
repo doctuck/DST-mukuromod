@@ -68,7 +68,7 @@ local function fn()
     inst.AnimState:SetBuild("mukuro_michael_bundle")
     inst.AnimState:PlayAnimation("idle_large")
 
-    --inst:AddTag("container")
+    --inst:AddTag("_container")
     inst:AddTag("mukuro_michael_bundle")
 
 

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+	<folder id="0" name="portal_frame">
+		<file id="0" name="portal_frame/portal_frame-0.png" width="100" height="100" pivot_x="0.5" pivot_y="0.5" />
+		<file id="1" name="portal_frame/portal_frame-1.png" width="300" height="300" pivot_x="0.662252" pivot_y="0.5" />
+		<file id="2" name="portal_frame/portal_frame-2.png" width="300" height="300" pivot_x="0.662252" pivot_y="0.5" />
+		<file id="3" name="portal_frame/portal_frame-3.png" width="300" height="300" pivot_x="0.662252" pivot_y="0.5" />
+		<file id="4" name="portal_frame/portal_frame-4.png" width="300" height="300" pivot_x="0.662252" pivot_y="0.5" />
+	</folder>
+	<folder id="1" name="rataibu_portal">
+		<file id="0" name="rataibu_portal/rataibu_portal-0.png" width="300" height="300" pivot_x="0.662252" pivot_y="0.5" />
+	</folder>
+	<entity id="0" name="mukuro_rataibu_portal">
+		<animation id="0" name="idle_loop" length="231" interval="33">
+			<mainline>
+				<key id="0" time="0">
+					<object_ref id="0" timeline="0" key="0" z_index="0" name="portal_frame" />
+					<object_ref id="1" timeline="1" key="0" z_index="1" name="rataibu_portal" />
+				</key>
+				<key id="1" time="33">
+					<object_ref id="0" timeline="0" key="1" z_index="0" name="portal_frame" />
+					<object_ref id="1" timeline="1" key="1" z_index="1" name="rataibu_portal" />
+				</key>
+				<key id="2" time="66">
+					<object_ref id="0" timeline="0" key="2" z_index="0" name="portal_frame" />
+					<object_ref id="1" timeline="1" key="2" z_index="1" name="rataibu_portal" />
+				</key>
+				<key id="3" time="99">
+					<object_ref id="0" timeline="0" key="3" z_index="0" name="portal_frame" />
+					<object_ref id="1" timeline="1" key="3" z_index="1" name="rataibu_portal" />
+				</key>
+				<key id="4" time="132">
+					<object_ref id="0" timeline="0" key="4" z_index="0" name="portal_frame" />
+					<object_ref id="1" timeline="1" key="4" z_index="1" name="rataibu_portal" />
+				</key>
+				<key id="5" time="165">
+					<object_ref id="0" timeline="0" key="5" z_index="0" name="portal_frame" />
+					<object_ref id="1" timeline="1" key="5" z_index="1" name="rataibu_portal" />
+				</key>
+				<key id="6" time="198">
+					<object_ref id="0" timeline="0" key="6" z_index="0" name="portal_frame" />
+					<object_ref id="1" timeline="1" key="6" z_index="1" name="rataibu_portal" />
+				</key>
+				<key id="7" time="231">
+					<object_ref id="0" timeline="0" key="7" z_index="0" name="portal_frame" />
+					<object_ref id="1" timeline="1" key="7" z_index="1" name="rataibu_portal" />
+				</key>
+			</mainline>
+			<timeline id="0" name="portal_frame">
+				<key id="0" time="0" spin="0">
+					<object folder="0" file="1" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="1" time="33" spin="0">
+					<object folder="0" file="1" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="2" time="66" spin="0">
+					<object folder="0" file="2" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="3" time="99" spin="0">
+					<object folder="0" file="2" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="4" time="132" spin="0">
+					<object folder="0" file="3" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="5" time="165" spin="0">
+					<object folder="0" file="3" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="6" time="198" spin="0">
+					<object folder="0" file="4" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="7" time="231" spin="0">
+					<object folder="0" file="4" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+			</timeline>
+			<timeline id="1" name="rataibu_portal">
+				<key id="0" time="0" spin="0">
+					<object folder="1" file="0" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="1" time="33" spin="0">
+					<object folder="1" file="0" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="2" time="66" spin="0">
+					<object folder="1" file="0" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="3" time="99" spin="0">
+					<object folder="1" file="0" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="4" time="132" spin="0">
+					<object folder="1" file="0" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="5" time="165" spin="0">
+					<object folder="1" file="0" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="6" time="198" spin="0">
+					<object folder="1" file="0" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+				<key id="7" time="231" spin="0">
+					<object folder="1" file="0" x="0" y="175" scale_x="1.5" scale_y="1.5" angle="0" />
+				</key>
+			</timeline>
+		</animation>
+	</entity>
+</spriter_data>

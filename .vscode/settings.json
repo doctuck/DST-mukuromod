@@ -1,0 +1,25 @@
+{
+    "Lua.diagnostics.globals": [
+		"Action",
+		"ACTIONS",
+		"Prefab",
+		"AddComponentAction",
+		"GetTime",
+		"TUNING",
+		"STRINGS",
+		"AddComponent",
+		"AddBrainPostInit",
+		"AddPrefabPostInit",
+		"SpawnPrefab",
+		"TheWorld",
+		"FindWalkableOffset",
+		"AddStategraphActionHandler",
+		"Vector3",
+		"CreateEntity",
+		"GLOBAL"
+	],
+    "editor.detectIndentation": false,
+	"editor.insertSpaces": false,
+	"editor.tabSize": 4,
+	"git.ignoreLimitWarning": true
+}

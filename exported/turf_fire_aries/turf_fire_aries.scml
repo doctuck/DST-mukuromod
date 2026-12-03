@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+	<folder id="0" name="turf_fire_aries">
+		<file id="0" name="turf_fire_aries/turf_fire_aries-0.png" width="199" height="153" pivot_x="0.5045226" pivot_y="0.5372549" />
+		<file id="1" name="turf_fire_aries/turf_fire_aries-1.png" width="199" height="153" pivot_x="0.5045226" pivot_y="0.5372549" />
+	</folder>
+	<entity id="0" name="turf_fire_aries">
+		<animation id="0" name="fire_aries" length="33" interval="33">
+			<mainline>
+				<key id="0" time="0">
+					<object_ref id="0" timeline="0" key="0" z_index="0" name="layer 43" />
+				</key>
+				<key id="1" time="33">
+					<object_ref id="0" timeline="0" key="1" z_index="0" name="layer 43" />
+				</key>
+			</mainline>
+			<timeline id="0" name="layer 43">
+				<key id="0" time="0" spin="0">
+					<object folder="0" file="0" x="-8.4" y="17.55" scale_x="1" scale_y="1" angle="0" />
+				</key>
+				<key id="1" time="33" spin="0">
+					<object folder="0" file="0" x="-8.4" y="17.55" scale_x="1" scale_y="1" angle="0" />
+				</key>
+			</timeline>
+		</animation>
+	</entity>
+</spriter_data>

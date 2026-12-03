@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
+    <folder id="0" name="aquarius">
+        <file id="0" name="aquarius/aquarius-0.png" width="180" height="180" pivot_x="0.5" pivot_y="0.0824176"/>
+    </folder>
+    <folder id="1" name="machine_shadow">
+        <file id="0" name="machine_shadow/machine_shadow-0.png" width="212" height="55" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <entity id="0" name="mukuro_aquarius">
+        <animation id="0" name="idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="machine_shadow-0" folder="1" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.6" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" name="aquarius-0" folder="0" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.082418" abs_angle="360" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="1" key="0" z_index="1"/>
+                </key>
+                <key id="1" time="33">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="machine_shadow-0">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" scale_x="0.6"/>
+                </key>
+                <key id="1" time="33" spin="0">
+                    <object folder="1" file="0" scale_x="0.6"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="aquarius-0">
+                <key id="0" spin="0">
+                    <object folder="0" file="0"/>
+                </key>
+                <key id="1" time="33" spin="0">
+                    <object folder="0" file="0"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="place" length="330">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="machine_shadow-0_000" folder="1" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.6" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" name="aquarius-0_000" folder="0" file="0" abs_x="0" abs_y="80" abs_pivot_x="0.5" abs_pivot_y="0.082418" abs_angle="360" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="1" key="0" z_index="1"/>
+                </key>
+                <key id="1" time="297">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                </key>
+                <key id="2" time="330">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="2" z_index="1"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="machine_shadow-0_000">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" scale_x="0.6"/>
+                </key>
+                <key id="1" time="297" spin="0">
+                    <object folder="1" file="0" scale_x="0.6"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="aquarius-0_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" y="80"/>
+                </key>
+                <key id="1" time="297" spin="0">
+                    <object folder="0" file="0"/>
+                </key>
+                <key id="2" time="330" spin="0">
+                    <object folder="0" file="0"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

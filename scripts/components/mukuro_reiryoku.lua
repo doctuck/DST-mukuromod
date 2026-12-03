@@ -17,8 +17,9 @@ end
 
 local Mukuro_Reiryoku = Class(function(self, inst)
         self.inst = inst
-        self.max = TUNING.MOD_MUKURO.badge.mukuro_reiryoku.max or 100
+        self.max = 100
         self.current = self.max * 0.6
+		self.min = 0
         self.rate = (TUNING.MOD_MUKURO.badge.mukuro_reiryoku.accumulate) or (10/60) --基础速率
         self.real_rate = self.rate  --真实速率,由多种因素计算而来,不可随意变动
         self.inst:DoPeriodicTask(PERIOD, OnTaskTick, nil, self)
@@ -30,16 +31,19 @@ local Mukuro_Reiryoku = Class(function(self, inst)
     }
 )
 function Mukuro_Reiryoku:SetMax(amount)
-    self.max = amount
-    if self.current > amount then
-        self.current = amount
+    self.max = math.abs(amount)
+    if self.current > math.abs(amount) then
+        self.current = math.abs(amount)
     end
     self:DoDelta(0)
 end
 
 function Mukuro_Reiryoku:DoDelta(delta, overtime)
     local oldcurrent = self.current
-    self.current = math.max(0, math.min(self.max, self.current + delta))
+	if self.redirect ~= nil then
+		self.redirect(self.inst, delta, overtime)
+	end
+    self.current = math.max(self.min, math.min(self.max, self.current + delta))
     self.inst:PushEvent("mukuro_reiryoku_delta",{old = oldcurrent, new = self.current, per = self.current/self.max})
     --print("有变化了,新值="..tostring(self.current))
 end

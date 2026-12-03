@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
+    <folder id="0" name="zodiac_aquarius">
+        <file id="0" name="zodiac_aquarius/zodiac_aquarius-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_aquarius/zodiac_aquarius-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="1" name="zodiac_aries">
+        <file id="0" name="zodiac_aries/zodiac_aries-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_aries/zodiac_aries-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="2" name="zodiac_cancer">
+        <file id="0" name="zodiac_cancer/zodiac_cancer-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_cancer/zodiac_cancer-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="3" name="zodiac_capricorn">
+        <file id="0" name="zodiac_capricorn/zodiac_capricorn-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_capricorn/zodiac_capricorn-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="4" name="zodiac_gemini">
+        <file id="0" name="zodiac_gemini/zodiac_gemini-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_gemini/zodiac_gemini-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="5" name="zodiac_leo">
+        <file id="0" name="zodiac_leo/zodiac_leo-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_leo/zodiac_leo-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="6" name="zodiac_libra">
+        <file id="0" name="zodiac_libra/zodiac_libra-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_libra/zodiac_libra-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="7" name="zodiac_pisces">
+        <file id="0" name="zodiac_pisces/zodiac_pisces-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_pisces/zodiac_pisces-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="8" name="zodiac_sagittarius">
+        <file id="0" name="zodiac_sagittarius/zodiac_sagittarius-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_sagittarius/zodiac_sagittarius-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="9" name="zodiac_scorpio">
+        <file id="0" name="zodiac_scorpio/zodiac_scorpio-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_scorpio/zodiac_scorpio-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="10" name="zodiac_taurus">
+        <file id="0" name="zodiac_taurus/zodiac_taurus-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_taurus/zodiac_taurus-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="11" name="zodiac_virgo">
+        <file id="0" name="zodiac_virgo/zodiac_virgo-0.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+		<file id="1" name="zodiac_virgo/zodiac_virgo-1.png" width="512" height="512" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <entity id="0" name="zodiac">
+        <animation id="0" name="aquarius_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_aquarius-0" folder="0" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_aquarius-0">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" angle="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="aries_idle" length="33" looping="false">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_aries-0" folder="1" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="0" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_aries-0">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" angle="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="2" name="cancer_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_cancer-0" folder="2" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_cancer-0">
+                <key id="0" spin="0">
+                    <object folder="2" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="3" name="capricorn_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_capricorn-0" folder="3" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_capricorn-0">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="4" name="gemini_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_gemini-0" folder="4" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_gemini-0">
+                <key id="0" spin="0">
+                    <object folder="4" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="5" name="leo_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_leo-0" folder="5" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_leo-0">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="6" name="libra_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_libra-0" folder="6" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_libra-0">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="7" name="pisces_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_pisces-0" folder="7" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_pisces-0">
+                <key id="0" spin="0">
+                    <object folder="7" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="8" name="sagittarius_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_sagittarius-0" folder="8" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_sagittarius-0">
+                <key id="0" spin="0">
+                    <object folder="8" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="9" name="scorpio_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_scorpio-0" folder="9" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_scorpio-0">
+                <key id="0" spin="0">
+                    <object folder="9" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="10" name="tarurs_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_taurus-0" folder="10" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_taurus-0">
+                <key id="0" spin="0">
+                    <object folder="10" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="11" name="virgo_idle" length="33">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="zodiac_virgo-0" folder="11" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="0.3" abs_scale_y="0.3" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="zodiac_virgo-0">
+                <key id="0" spin="0">
+                    <object folder="11" file="0" scale_x="0.3" scale_y="0.3"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

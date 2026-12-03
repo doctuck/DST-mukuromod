@@ -302,7 +302,7 @@ return {
         MICHAEL_RATAIBU_TP =       --动作MICHAEL_RATAIBU_TP
         {
             GENERIC = "Can't teleport",
-            UNSAFE = "Not safe there",
+            UNSAFE = "There Unsafe",
             NOREIRYOKU = "Not enough spirit energy",
         },
         CASTAOE = {     --施法
@@ -310,6 +310,12 @@ return {
             NOREIRYOKU = "Not enough spirit energy.",
             NOITEM = "Nothing at all.",
             COOLDOWN = "Please wait a little longer",
+            NOELOAH = "I should put on \"Spirit_Gear·eloah\" first",
+        },
+		CHARGE_FROM =	--尝试用避雷针充电
+        {
+            NOT_ENOUGH_CHARGE = "I can't use the electricity from this.",
+            CHARGE_FULL = "It is surprisingly effective!",
         },
         CHAI_BUNDLE = { --动作CHAI_BUNDLE失败语音
             GENERIC = "I can't do it",
@@ -322,7 +328,8 @@ return {
         NO_TECH = "Need a better workbench", --没有对应科技
         NO_STATION = "I can't do this right now", --没有停下来(人物要停下来才能制作东西)
     },
-    ACTIONFAIL_GENERIC = "I can't do it", --动作失败的通用语音
+	ANNOUNCE_MUKURO_RATAIBU_PORTAL = "I go wherever I want",	--封解主传送出来时的语音
+    ACTIONFAIL_GENERIC = "There's always something elf can't do", --动作失败的通用语音
     ANNOUNCE_BOAT_LEAK = "The boat is leaking", --船漏水
     ANNOUNCE_BOAT_SINK = "Time to use my spear to leave", --船即将沉没
     ANNOUNCE_DIG_DISEASE_WARNING = "...", --挖起生病的植物
@@ -359,7 +366,7 @@ return {
         GENERIC = "Delicious",              --吃东西
         PAINFUL = "This isn't food.",       --吃到会扣除生命值的食物
         SPOILED = "Ugh, tastes terrible...", --吃腐烂食物
-        STALE = "Hmm? I don't want to eat this.", --吃黄色即将变红的食物
+        STALE = "Hmm…I don't really feel like eating food that's not fresh.", --吃黄色即将变红的食物
         INVALID = "Why would I eat this?",  --拒吃
         YUCKY = "My stomach feels bad",     --吃红色快要腐烂的食物
         PREPARED = "Very tasty food"        --吃到带有"好东西"标签的食物(似乎只有沃利能够触发这句语音)
@@ -393,7 +400,7 @@ return {
     ANNOUNCE_WORMS = "Something underground is approaching", --蠕虫袭击
     ANNOUNCE_WORMS_BOSS = "Something huge underground", --巨大洞穴蠕虫袭击
     ANNOUNCE_ACIDBATS = "Bats are coming",         --洞穴世界酸雨时, 蝙蝠袭击
-    ANNOUNCE_HUNGRY = "Hmm... hungry...",        --饥饿度低于33.3%
+    ANNOUNCE_HUNGRY = "Hmm...I'm hungry...",        --饥饿度低于33.3%
     ANNOUNCE_HUNT_BEAST_NEARBY = "Very close",              --即将找到野兽
     ANNOUNCE_HUNT_LOST_TRAIL = "The trail is lost...",    --猎物（大象脚印丢失）
     ANNOUNCE_HUNT_LOST_TRAIL_SPRING = "The trail is lost...",    --大猎物丢失踪迹
@@ -414,8 +421,8 @@ return {
     ANNOUNCE_NOHUNGERSLEEP = "Can't sleep hungry",      --饿了无法睡觉
     ANNOUNCE_NOSLEEPONFIRE = "It's on fire, can't sleep", --营帐着火无法睡觉
     ANNOUNCE_NODANGERSIESTA = "Someone doesn't want me to sleep", --危险, 不能午睡
-    ANNOUNCE_NONIGHTSIESTA = "Maybe this place is better for a nap", --夜晚睡凉棚
-    ANNOUNCE_NONIGHTSIESTA_CAVE = "A short nap",             --在洞穴里夜晚睡凉棚
+    ANNOUNCE_NONIGHTSIESTA = "Maybe this place is better for a nap,But not right now", --夜晚试图睡凉棚
+    ANNOUNCE_NONIGHTSIESTA_CAVE = "Just a little rest... no, it's too dangerous.",		--在洞穴里夜晚试图睡凉棚
     ANNOUNCE_NOHUNGERSIESTA = "Can't nap hungry",        --饱度不足无法午睡
     ANNOUNCE_PECKED = "Even an animal, unforgivable", --被小高鸟啄
     ANNOUNCE_QUAKE = "Earthquake or spacequake?", --地震
@@ -430,6 +437,7 @@ return {
     ANNOUNCE_TRAP_WENT_OFF = "Who set up this ambush?", --触发陷阱（例如冬季陷阱）
     ANNOUNCE_UNIMPLEMENTED = "I don't think it's finished yet", --(暂无注释)
     ANNOUNCE_WORMHOLE = "Not as good as my spear.", --跳虫洞出来时
+    --ANNOUNCE_WORMHOLE_SAMESPOT = "only_used_by_winona",
     --ANNOUNCE_TOWNPORTALTELEPORT = "",      --豪华传送
     ANNOUNCE_CANFIX = "There's still a chance to repair", --发现墙壁可以修理
     ANNOUNCE_ACCOMPLISHMENT = "I will try harder",       --获得成就(似乎是没被调用的废案)
@@ -640,18 +648,22 @@ return {
 
     DESCRIBE = --检查描述
     {
-        --[[--yoshino
+        --yoshino
         YOSHINON = "Yoshinon... did Yoshino drop it?", --四糸奈手偶(检查四糸奈时六喰说的话（特殊语音）)
         YOSHINO_ELYONBAN = "Yoshino's astral dress, this land allows it to exist separate from the spirit itself", --四糸乃的初始灵装
         YOSHINO_ELFZ = "Inversion", --四糸乃的反转体灵装
-        YOSHINO_SIRVON = "Ice Crystal傀儡·Frozen Armor", --四糸乃的特殊灵装——冰铠的特殊语音
+        YOSHINO_SIRVON = "Ice Crystal·Frozen Armor", --四糸乃的特殊灵装——冰铠的特殊语音
         YOSHINO_MILKCOCO = "A cup of milk cocoa, hmm~ tastes good", --牛奶可可(四糸乃模组的新增料理)
         YOSHINO_OYAKODON = "Oyakodon... somewhat nostalgic", --亲子丼(四糸乃模组的新增料理)
         YOSHINO_CRYSTAL = "The source of Yoshino's spirit power, it has been filtered and purified", --灵结晶
         YOSHINO_ANTICRYSTAL = "The source of Yoshino's spirit power, but this one... it's very harmful to people", --反灵结晶
-        YOSHINO_ZADKIEL = "Angel·Ice Crystal傀儡",
-        --]]--
-
+        YOSHINO_ZADKIEL = "Angel·Ice Crystal·Frozen",
+        
+        --mukuro
+        MUKURO_MICHAEL = "michael~!",    --检查封解主时，六喰的专属台词
+		MUKURO_TIPHERETH = "The source of an elf's magic is easier to handle if it's pure.",	--六喰的灵结晶
+		MUKURO_KAITUL = "The source of an elf's magic, this is what it looks like before being purified.",	--六喰的反灵结晶
+        
         MULTIPLAYER_PORTAL = "The gate to this world",           --绚丽之门
         MULTIPLAYER_PORTAL_MOONROCK = "A more magnificent gate", --天体传送门
         MOONROCKIDOL = "It has special uses at certain times",   --月岩雕像
@@ -2249,7 +2261,7 @@ return {
 			BURNING = "A burning sapling...",			-- 正在燃烧
 			WITHERED = "It has withered...",				-- 枯萎了
 			GENERIC = "It's striving to grow.",			-- 常态默认
-			PICKED = "Maybe next time, little sapling.",	-- 被采完了
+			PICKED = "It's just not the right time yet.",	-- 被采完了
 			--DISEASED = "它不再留恋这个世界...",		-- 物品名:"树苗"->生病了(已废弃的机制)
 			--DISEASING = "它在悬崖上...",		-- 物品名:"树苗"->正在生病(已废弃的机制)
 		},
@@ -5094,7 +5106,67 @@ return {
 
         CARNIVALGAME_GOLFPROP_FAN = "Where will it blow the ball?", -- fan that blows wind and pushes in a direction
 		
-		
+		-- Rifts 8
+		ROCKY_BOSS =		--岩石大师
+        {
+            GENERIC = "It has giant pincers!",		--常态默认
+            BOULDER = "An uneasy aura comes from the stone",		--缩壳
+            ACID = "The acid rain has changed its structure",			--酸雨下，硝石形态
+        },
+		ROCKY_BOSS_SHADOW = "It has reversed too…?",	--枯萎岩石大师
+        BAT_BOSS =		--猎犬蝙蝠
+        {
+            GENERIC = "Hmm… a different kind of bat",		--常态默认
+            ACID = "This rain is making it emotionally unstable",		--酸雨
+        },
+		BAT_BOSS_SHADOW = "It has reversed too…?",	--枯萎猎犬蝙蝠
+
+        BATBOSSCAVE =		--巨蝠洞
+        {
+            GENERIC = "There seems to be something inside",		--常态默认
+            VACANT = "Completely empty",			--空置
+        },
+
+        WORM_BOSS_SHADOW = "It has reversed too…?",		--枯萎洞穴巨虫
+
+        ARMOR_ROCKY = "This armor…… is just like its skin",			--嶙峋甲壳
+        BAT_BOSSCORPSEHAT = "Just looking at it makes me uncomfortable",		--蝙蝠帽
+
+        ATRIUM_RITUAL_ORGAN_ROCKY =		--枯萎钳爪
+        {
+            GENERIC = "This is a trophy",		--常态默认
+            IN_RITUAL = "An offering required for the ritual", -- 仪式中
+        },
+        ATRIUM_RITUAL_ORGAN_BAT =		--枯萎喉头
+        {
+            GENERIC = "This is a trophy",		--常态默认
+            IN_RITUAL = "An offering required for the ritual", -- 仪式中
+        },
+        ATRIUM_RITUAL_ORGAN_WORM =		--枯萎内脏
+        {
+            GENERIC = "This is a trophy",		--常态默认
+            IN_RITUAL = "An offering required for the ritual", -- 仪式中
+        },
+
+		CHARLIE_BOSS = "This turn of events is wrong…",		--藏影女王
+		SHROUDEN =			--暗影憎恶
+		{
+			GENERIC = "This turn of events is wrong…",				--二阶段大体型
+			PUDDLE = "That eye… I should just destroy it",		-- 击杀后落在地上的眼睛
+		},
+
+        CHARLIEARENA_SPIKE = "Trying to use something like this to stop me, hmph!",	--绝望石矿苗（Boss技能版）
+
+        KING_CANE =		--国王魔杖
+        {
+            GENERIC = "It's a very powerful scepter~",	--常态默认
+            EMPTY = "It needs a gem", -- 空的，需要镶嵌宝石
+        },
+        QUEEN_TORCH = "Its flames unsettle the mind",		--女王火炬
+        
+        CHARLIEARENA_TELEPORTER = "Hmm, I should get prepared before setting out",	--查理的竞技场传送器
+
+        MASK_CHARLIE_BOSSHAT = "Is this also a trophy……",		--查理女王面容
     },
 	DESCRIBE_GENERIC = "What is this?",		--检查物品描述的缺省值
     DESCRIBE_TOODARK = "It's getting dark",			--天太黑

@@ -1,24 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
     <folder id="0" name="mukuro_michael">
-        <file id="0" name="mukuro_michael/mukuro_michael-0.png" width="128" height="128" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="0" name="mukuro_michael/mukuro_michael-0.png" width="128" height="128" pivot_x="0.038462" pivot_y="0.0923077"/>
+    </folder>
+    <folder id="1" name="animshadow">
+        <file id="0" name="animshadow/animshadow-0.png" width="800" height="458" pivot_x="0.4601" pivot_y="0.382609"/>
     </folder>
     <entity id="0" name="mukuro_michael">
         <animation id="0" name="idle" length="100">
             <mainline>
                 <key id="0">
-                    <object_ref id="0" name="mukuro_michael-0" folder="0" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="360" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="0" name="mukuro_michael-0" folder="0" file="0" abs_x="0" abs_y="-0" abs_pivot_x="0.038462" abs_pivot_y="0.092308" abs_angle="32" abs_scale_x="2" abs_scale_y="2" abs_a="1" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" name="animshadow-0" folder="1" file="0" abs_x="0" abs_y="0" abs_pivot_x="0.4601" abs_pivot_y="0.382609" abs_angle="360" abs_scale_x="0.337635" abs_scale_y="0.337635" abs_a="1" timeline="1" key="0" z_index="1"/>
                 </key>
                 <key id="1" time="100">
                     <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
                 </key>
             </mainline>
             <timeline id="0" name="mukuro_michael-0">
                 <key id="0" spin="0">
-                    <object folder="0" file="0"/>
+                    <object folder="0" file="0" y="-0" angle="32" scale_x="2" scale_y="2"/>
                 </key>
                 <key id="1" time="100" spin="0">
-                    <object folder="0" file="0"/>
+                    <object folder="0" file="0" y="-0" angle="32" scale_x="2" scale_y="2"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="animshadow-0">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" scale_x="0.337635" scale_y="0.337635"/>
+                </key>
+                <key id="1" time="100" spin="0">
+                    <object folder="1" file="0" scale_x="0.337635" scale_y="0.337635"/>
                 </key>
             </timeline>
         </animation>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+	<folder id="0" name="swap_bow">
+		<file id="0" name="swap_bow/swap_bow-0-0.png" width="134" height="320" pivot_x="0.6828358" pivot_y="0.425" />
+		<file id="1" name="swap_bow/swap_bow-0-1.png" width="134" height="320" pivot_x="0.6828358" pivot_y="0.425" />
+		<file id="2" name="swap_bow/swap_bow-0-2.png" width="134" height="320" pivot_x="0.6828358" pivot_y="0.425" />
+		<file id="3" name="swap_bow/swap_bow-0-3.png" width="134" height="320" pivot_x="0.6828358" pivot_y="0.425" />
+		<file id="4" name="swap_bow/swap_bow-0-4.png" width="134" height="320" pivot_x="0.6828358" pivot_y="0.425" />
+		<file id="5" name="swap_bow/swap_bow-0-5.png" width="134" height="320" pivot_x="0.6828358" pivot_y="0.425" />
+		<file id="6" name="swap_bow/swap_bow-0-6.png" width="134" height="320" pivot_x="0.6828358" pivot_y="0.425" />
+		<file id="7" name="swap_bow/swap_bow-0-7.png" width="134" height="320" pivot_x="0.6828358" pivot_y="0.425" />
+		<file id="8" name="swap_bow/swap_bow-8-0.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+		<file id="9" name="swap_bow/swap_bow-8-1.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+		<file id="10" name="swap_bow/swap_bow-8-2.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+		<file id="11" name="swap_bow/swap_bow-8-3.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+		<file id="12" name="swap_bow/swap_bow-8-4.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+		<file id="13" name="swap_bow/swap_bow-8-5.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+		<file id="14" name="swap_bow/swap_bow-8-6.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+		<file id="15" name="swap_bow/swap_bow-8-7.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+		<file id="16" name="swap_bow/swap_bow-8-8.png" width="140" height="320" pivot_x="0.6" pivot_y="0.425" />
+	</folder>
+	<folder id="1" name="swap_btm">
+		<file id="0" name="swap_btm/swap_btm-0.png" width="50" height="240" pivot_x="0.21852997" pivot_y="0.3293687" />
+		<file id="1" name="swap_btm/swap_btm-1.png" width="240" height="300" pivot_x="0.5" pivot_y="0.5" />
+		<file id="2" name="swap_btm/swap_btm-2.png" width="240" height="300" pivot_x="0.8008207" pivot_y="0.013317108" />
+		<file id="3" name="swap_btm/swap_btm-3.png" width="100" height="100" pivot_x="0.5" pivot_y="0.5" />
+		<file id="4" name="swap_btm/swap_btm-4.png" width="200" height="180" pivot_x="0.7193469" pivot_y="0.022563338" />
+		<file id="5" name="swap_btm/swap_btm-5.png" width="200" height="180" pivot_x="0.73706347" pivot_y="0.15642157" />
+		<file id="6" name="swap_btm/swap_btm-6.png" width="100" height="300" pivot_x="0.5211843" pivot_y="0.49352127" />
+		<file id="7" name="swap_btm/swap_btm-7.png" width="100" height="300" pivot_x="0.51356566" pivot_y="0.4906537" />
+		<file id="8" name="swap_btm/swap_btm-8.png" width="200" height="180" pivot_x="0.73706347" pivot_y="0.15642157" />
+		<file id="9" name="swap_btm/swap_btm-9.png" width="150" height="240" pivot_x="1.1466666" pivot_y="0.40833333" />
+		<file id="10" name="swap_btm/swap_btm-10.png" width="150" height="240" pivot_x="0.9806688" pivot_y="0.40833333" />
+		<file id="11" name="swap_btm/swap_btm-11.png" width="175" height="240" pivot_x="0.9834304" pivot_y="0.4" />
+		<file id="12" name="swap_btm/swap_btm-12.png" width="125" height="300" pivot_x="1.1775758" pivot_y="0.013317049" />
+		<file id="13" name="swap_btm/swap_btm-13.png" width="175" height="240" pivot_x="0.9839827" pivot_y="-0.108353674" />
+		<file id="14" name="swap_btm/swap_btm-14.png" width="200" height="240" pivot_x="0.8609848" pivot_y="-0.108353674" />
+		<file id="15" name="swap_btm/swap_btm-15.png" width="100" height="100" pivot_x="0.5" pivot_y="0.5" />
+		<file id="16" name="swap_btm/swap_btm-16.png" width="100" height="100" pivot_x="0.5" pivot_y="0.5" />
+	</folder>
+	<entity id="0" name="swap_mukuro_scorpio_bow">
+		<animation id="0" name="BUILD" length="33" interval="33">
+			<mainline>
+				<key id="0" time="0">
+					<object_ref id="0" timeline="0" key="0" z_index="0" name="bow_btm" />
+				</key>
+			</mainline>
+			<timeline id="0" name="bow_btm">
+				<key id="0" time="0" spin="0" curve_type="instant">
+					<object folder="0" file="0" x="0" y="-0" scale_x="1" scale_y="1" angle="0" />
+				</key>
+			</timeline>
+		</animation>
+	</entity>
+</spriter_data>
